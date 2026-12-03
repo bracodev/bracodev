@@ -11,10 +11,6 @@
 </p>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?quote=code_is_like_humor_when_you_have_to_explain_it_its_bad&theme=transparent&bg_color=09090b&text_color=22d3ee" alt="Quote" />
-</p>
-
-<p align="center">
   <a href="https://linkedin.com/in/bracodev">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -44,32 +40,52 @@
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-### Backend
-![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=flat&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=flat&logo=php&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-%2343393.svg?style=flat&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23512BD4.svg?style=flat&logo=csharp&logoColor=white)
+<table>
+<tr>
+<td valign="top" width="25%">
 
-### Frontend
-![Vue.js](https://img.shields.io/badge/Vue.js-%234FC08D.svg?style=flat&logo=vuedotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=flat&logo=angular&logoColor=white)
-![Quasar](https://img.shields.io/badge/Quasar-%1976D2.svg?style=flat&logo=quasar&logoColor=white)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
+### 💻 Backend
+![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?&style=flat&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?&style=flat&logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-%2343393.svg?&style=flat&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?&style=flat&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-%23512BD4.svg?&style=flat&logo=csharp&logoColor=white)
 
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-%23232F3E.svg?style=flat&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=flat&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-%FC6D26.svg?style=flat&logo=gitlab&logoColor=white)
+</td>
+<td valign="top" width="25%">
 
-### Databases
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DD0031.svg?style=flat&logo=redis&logoColor=white)
+### 🎨 Frontend
+![Vue.js](https://img.shields.io/badge/Vue.js-%234FC08D.svg?&style=flat&logo=vuedotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?&style=flat&logo=angular&logoColor=white)
+![Quasar](https://img.shields.io/badge/Quasar-%1976D2.svg?&style=flat&logo=quasar&logoColor=white)
+![React](https://img.shields.io/badge/React-%2320232a.svg?&style=flat&logo=react&logoColor=%2361DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?&style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?&style=flat&logo=css3&logoColor=white)
+
+</td>
+<td valign="top" width="25%">
+
+### ☁️ Cloud & DevOps
+![AWS](https://img.shields.io/badge/AWS-%23232F3E.svg?&style=flat&logo=amazon-aws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?&style=flat&logo=docker&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?&style=flat&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-%FC6D26.svg?&style=flat&logo=gitlab&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-%23009639.svg?&style=flat&logo=nginx&logoColor=white)
+
+</td>
+<td valign="top" width="25%">
+
+### 🗄️ Databases
+![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?&style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?&style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?&style=flat&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-%23DD0031.svg?&style=flat&logo=redis&logoColor=white)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -100,13 +116,33 @@
 
 ---
 
-## Skills
+## 📋 Skills
 
-**Methodologies:** Scrum · Kanban
+### 🏗️ Architecture & Patterns
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-%23007ACC.svg?&style=flat)
+![Microservices](https://img.shields.io/badge/Microservices-%2361DAFB.svg?&style=flat)
+![RESTful API](https://img.shields.io/badge/REST-%23FF6B6B.svg?&style=flat)
+![GraphQL](https://img.shields.io/badge/GraphQL-%23E10098.svg?&style=flat)
+![SOLID](https://img.shields.io/badge/SOLID-%2300D9FF.svg?&style=flat)
 
-**Tools:** Jira · Asana · Trello · Miro · Figma
+### 📊 Project Management
+![Jira](https://img.shields.io/badge/Jira-%0052CC.svg?&style=flat&logo=jira&logoColor=white)
+![ClickUp](https://img.shields.io/badge/ClickUp-%23EB3449.svg?&style=flat&logo=clickup&logoColor=white)
+![Asana](https://img.shields.io/badge/Asana-%F06A6A.svg?&style=flat&logo=asana&logoColor=white)
+![Trello](https://img.shields.io/badge/Trello-%0079BF.svg?&style=flat&logo=trello&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-%23000000.svg?&style=flat&logo=notion&logoColor=white)
 
-**Other:** WordPress · C# · VB.NET · UI/UX Design
+### 🎯 Design & Collaboration
+![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?&style=flat&logo=figma&logoColor=white)
+![Miro](https://img.shields.io/badge/Miro-%050038.svg?&style=flat&logo=miro&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-%234A154B.svg?&style=flat&logo=slack&logoColor=white)
+![Zoom](https://img.shields.io/badge/Zoom-%2D8CFF.svg?&style=flat&logo=zoom&logoColor=white)
+
+### 📝 Methodologies
+Scrum · Kanban · Agile · DevOps · CI/CD
+
+### 🔧 Other Tools
+WordPress · WooCommerce · Elementor · C# · VB.NET · UI/UX Design
 
 ---
 
