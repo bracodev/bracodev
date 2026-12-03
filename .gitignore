@@ -1,0 +1,8 @@
+# Ignorar todo
+*
+
+# Excepto el README
+!README.md
+
+# Permitir archivos oculta necesarios
+!.gitignore
