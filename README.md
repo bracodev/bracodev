@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?quote=code_is_like_humor_when_you_have_to_explain_it_its_bad&theme=transparent&bg_color=09090b&text_color=22d3ee" alt="Quote" />
+</p>
+
+<p align="center">
   <a href="https://linkedin.com/in/bracodev">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -28,6 +32,14 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=bracodev&style=flat-square&color=22d3ee&label=Profile%20Views" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Available-for%20Hire-22d3ee?style=flat-square" alt="Available for Hire" />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/bracodev" target="_blank">
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://linkedin.com/in/bracodev&bgcolor=09090b&color=22d3ee" alt="QR Code - LinkedIn" />
+  </a>
+  <br>
+  <sub>Scan to connect on LinkedIn</sub>
 </p>
 
 ---
@@ -60,30 +72,6 @@
 ![Redis](https://img.shields.io/badge/Redis-%23DD0031.svg?style=flat&logo=redis&logoColor=white)
 
 ---
-
-## Experience
-
-```mermaid
-gantt
-    title Career Timeline
-    dateFormat  YYYY-MM
-    axisFormat  %Y
-    
-    section DevOps & Architecture
-    DevOps Lead & Senior Dev       :active, 2023-01, now
-    
-    section Fullstack
-    Product Owner & Architect      :2021-01, 2022-12
-    Senior Fullstack Developer     :2019-01, 2020-12
-    
-    section Backend
-    Backend PHP Developer          :2017-01, 2018-12
-    Fullstack Lead                 :2015-01, 2016-12
-    
-    section Early Career
-    Senior Web Developer           :2013-01, 2014-12
-    .NET Developer                 :2011-01, 2012-12
-```
 
 | Role | Focus |
 |------|-------|
