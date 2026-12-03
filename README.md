@@ -101,6 +101,44 @@
 
 ---
 
+## 🧠 AI-Enhanced Development
+
+> *"I don't just use AI tools — I engineer them to solve problems."*
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+### Intelligent Development
+Building solutions that leverage AI as a force multiplier — not just as a tool, but as a collaborative partner in the development lifecycle.
+
+**Core Capabilities:**
+- 🎯 **Context-Aware Development** — Preserving and retrieving project knowledge across sessions for autonomous AI agents
+- 🔄 **Agent Orchestration** — Designing multi-agent workflows that delegate tasks with clear responsibilities and escalation paths
+- 🛠️ **Custom Skill Creation** — Building reusable AI capabilities for specific domains (AWS services, Laravel patterns, Vue components, AWS CDK)
+- 📜 **Instruction Engineering** — Writing precise rules, prompts, and constraints that guide AI behavior consistently and safely
+
+</td>
+<td valign="top" width="50%">
+
+### Engineering AI Systems
+Transforming complex requirements into autonomous, reliable, and measurable AI-driven solutions.
+
+**What I Build:**
+- ⚡ **Custom CLI Commands** — Wrapping multi-step processes into single, executable actions
+- 🧩 **MCP Servers** — Integration endpoints connecting AI agents to AWS, databases, APIs, and external services
+- 🧠 **Agent Architectures** — Orchestrated AI workers with defined roles, memory management, and task handoff
+- 📐 **Skill Pipelines** — Chains of capabilities that handle end-to-end workflows autonomously
+- 🔧 **Rules & Guardrails** — Safety nets ensuring AI outputs align with project standards and security policies
+
+</td>
+</tr>
+</table>
+
+**Tools I work with:** Claude Code, OpenCode, Cursor, Windsurf, GitHub Copilot
+
+---
+
 ## Featured Projects
 
 | Project | Description | Tech |
@@ -145,6 +183,21 @@
 ![Miro](https://img.shields.io/badge/Miro-%23050038.svg?&style=flat&logo=miro&logoColor=white)
 ![Slack](https://img.shields.io/badge/Slack-%234A154B.svg?&style=flat&logo=slack&logoColor=white)
 ![Zoom](https://img.shields.io/badge/Zoom-%232D8CFF.svg?&style=flat&logo=zoom&logoColor=white)
+
+### 🤖 AI-Powered Development
+![Claude Code](https://img.shields.io/badge/Claude_Code-FF6B6B?style=flat)
+![OpenCode](https://img.shields.io/badge/OpenCode-7C3AED?style=flat)
+![Cursor](https://img.shields.io/badge/Cursor-1B1B1B?style=flat)
+![Windsurf](https://img.shields.io/badge/Windsurf-1E3A5F?style=flat)
+![GitHub%20Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat)
+
+### ⚡ Agent & Skill Engineering
+![Skill%20Creation](https://img.shields.io/badge/Skill_Creation-10B981?style=flat)
+![Rules%20%26%20Instructions](https://img.shields.io/badge/Rules_%26_Instructions-F59E0B?style=flat)
+![Agent%20Orchestration](https://img.shields.io/badge/Agent_Orchestration-EC4899?style=flat)
+![MCP%20Server](https://img.shields.io/badge/MCP_Server-8B5CF6?style=flat)
+![Prompts%20Engineering](https://img.shields.io/badge/Prompt_Engineering-06B6D4?style=flat)
+![Context%20Management](https://img.shields.io/badge/Context_Management-84CC16?style=flat)
 
 ### 📝 Methodologies
 Scrum · Kanban · Agile · DevOps · CI/CD
