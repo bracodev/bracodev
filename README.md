@@ -126,17 +126,25 @@
 ![SOLID](https://img.shields.io/badge/SOLID-%2300D9FF.svg?&style=flat)
 
 ### 📊 Project Management
-![Jira](https://img.shields.io/badge/Jira-%0052CC.svg?&style=flat&logo=jira&logoColor=white)
-![ClickUp](https://img.shields.io/badge/ClickUp-%23EB3449.svg?&style=flat&logo=clickup&logoColor=white)
-![Asana](https://img.shields.io/badge/Asana-%F06A6A.svg?&style=flat&logo=asana&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-%0079BF.svg?&style=flat&logo=trello&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?&style=flat&logo=notion&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat)
+![ClickUp](https://img.shields.io/badge/ClickUp-EB3449?style=flat)
+![Asana](https://img.shields.io/badge/Asana-F06A6A?style=flat)
+![Trello](https://img.shields.io/badge/Trello-0079BF?style=flat)
+![Notion](https://img.shields.io/badge/Notion-000000?style=flat)
 
-### 🎯 Design & Collaboration
+### WordPress Development
+![WordPress](https://img.shields.io/badge/WordPress-117AC9?style=flat)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-9659EF?style=flat)
+![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat)
+![Theme Dev](https://img.shields.io/badge/Theme_Dev-117AC9?style=flat)
+![Plugin Dev](https://img.shields.io/badge/Plugin_Dev-117AC9?style=flat)
+![Elementor Widgets](https://img.shields.io/badge/Elementor_Widgets-92003B?style=flat)
+
+### 🎨 Design & Collaboration
 ![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?&style=flat&logo=figma&logoColor=white)
-![Miro](https://img.shields.io/badge/Miro-%050038.svg?&style=flat&logo=miro&logoColor=white)
+![Miro](https://img.shields.io/badge/Miro-%23050038.svg?&style=flat&logo=miro&logoColor=white)
 ![Slack](https://img.shields.io/badge/Slack-%234A154B.svg?&style=flat&logo=slack&logoColor=white)
-![Zoom](https://img.shields.io/badge/Zoom-%2D8CFF.svg?&style=flat&logo=zoom&logoColor=white)
+![Zoom](https://img.shields.io/badge/Zoom-%232D8CFF.svg?&style=flat&logo=zoom&logoColor=white)
 
 ### 📝 Methodologies
 Scrum · Kanban · Agile · DevOps · CI/CD
