@@ -1,0 +1,20 @@
+{
+  "name": "bracodev",
+  "type": "module",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14",
+    "firebase": "^13.4.0",
+    "firestore": "^1.1.6"
+  }
+}

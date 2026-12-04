@@ -1,0 +1,161 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  const langs = ['en', 'es'];
+  
+  const paths = [];
+  for (const lang of langs) {
+    const langPosts = posts.filter(post => post.data.lang === lang);
+    for (const post of langPosts) {
+      paths.push({
+        params: { lang, slug: post.data.slug },
+        props: { post }
+      });
+    }
+  }
+  return paths;
+}
+
+const { post } = Astro.props;
+const lang = Astro.params.lang as 'en' | 'es';
+const { Content } = await render(post);
+
+const formatDate = (date: Date) => {
+  return date.toLocaleDateString(lang === 'es' ? 'es-ES' : 'en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric'
+  });
+};
+
+const t = {
+  en: { back: '← Back to Blog' },
+  es: { back: '← Volver al Blog' }
+};
+
+const otherLang = lang === 'en' ? 'es' : 'en';
+
+// Get translated post if exists
+const allPosts = await getCollection('blog');
+const translatedPost = allPosts.find(p => 
+  p.data.lang === otherLang && 
+  p.data.translationGroup === post.data.translationGroup
+);
+const translatedSlug = translatedPost?.data.slug;
+
+const otherLangPage = translatedSlug 
+  ? `/bracodev/${otherLang}/blog/${translatedSlug}`
+  : `/bracodev/${otherLang}/blog`;
+---
+
+<BaseLayout 
+  title={`${post.data.title} | BRACODEV`} 
+  lang={lang} 
+  description={post.data.description}
+  alternateUrl={otherLangPage}
+>
+  <article class="blog-post">
+    <header class="post-header">
+      <div class="container">
+        <a href={`/bracodev/${lang}/blog`} class="back-link">{t[lang].back}</a>
+        
+        <div class="post-meta">
+          <time datetime={post.data.pubDate.toISOString()}>
+            {formatDate(post.data.pubDate)}
+          </time>
+        </div>
+        
+        <h1 class="post-title">{post.data.title}</h1>
+        
+        {post.data.tags.length > 0 && (
+          <div class="post-tags">
+            {post.data.tags.map(tag => (
+              <span class="tag">{tag}</span>
+            ))}
+          </div>
+        )}
+      </div>
+    </header>
+
+    <div class="post-content">
+      <div class="container container-narrow">
+        <Content />
+      </div>
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+
+  .post-header {
+    padding-top: 8rem;
+    padding-bottom: 5rem;
+    text-align: center;
+    background: linear-gradient(180deg, #112124 0%, #09090b 100%);
+  }
+
+  .back-link {
+    display: inline-block;
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 0.875rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .post-meta {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    margin-bottom: 1rem;
+  }
+
+  .post-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    max-width: 800px;
+    margin: 0 auto 1.5rem;
+  }
+
+  .post-tags {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  .tag {
+    padding: 0.375rem 0.75rem;
+    background: var(--accent-dim);
+    border-radius: 6px;
+    color: var(--accent);
+    font-size: 0.8125rem;
+  }
+
+  .post-content {
+    padding-bottom: 5rem;
+  }
+
+  .container-narrow {
+    max-width: 720px;
+  }
+
+  .post-content :global(h2) {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 2rem 0 1rem;
+  }
+
+  .post-content :global(p) {
+    font-size: 1.0625rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+  }
+
+  .post-content :global(a) {
+    color: var(--accent);
+  }
+</style>

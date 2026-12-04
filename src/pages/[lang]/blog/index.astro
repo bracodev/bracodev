@@ -1,0 +1,178 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: 'en' } },
+    { params: { lang: 'es' } },
+  ];
+}
+
+const { lang } = Astro.params;
+
+const posts = (await getCollection('blog'))
+  .filter(post => !post.data.draft && post.data.lang === lang)
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+const formatDate = (date: Date) => {
+  return date.toLocaleDateString(lang === 'es' ? 'es-ES' : 'en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric'
+  });
+};
+
+const t = {
+  en: { title: 'Blog', subtitle: 'Technical articles, tutorials, and insights', noPosts: 'No posts yet. Check back soon!' },
+  es: { title: 'Blog', subtitle: 'Artículos técnicos, tutoriales e información', noPosts: 'Aún no hay posts. ¡Vuelve pronto!' }
+}[lang as keyof typeof en] || { title: 'Blog', subtitle: '', noPosts: '' };
+---
+
+<BaseLayout title="Blog | BRACODEV" {lang}>
+  <section class="blog-hero">
+    <div class="container">
+      <h1 class="blog-title">{t.title}</h1>
+      <p class="blog-subtitle">{t.subtitle}</p>
+    </div>
+  </section>
+
+  <section class="blog-posts">
+    <div class="container">
+      {posts.length === 0 ? (
+        <p class="no-posts">{t.noPosts}</p>
+      ) : (
+        <div class="posts-grid">
+          {posts.map((post) => (
+            <article class="post-card">
+              <a href={`/bracodev/${lang}/blog/${post.data.slug}`} class="post-link">
+                {post.data.heroImage && (
+                  <div class="post-image">
+                    <img src={`/bracodev/${post.data.heroImage}`} alt={post.data.title} />
+                  </div>
+                )}
+                <div class="post-content">
+                  <div class="post-meta">
+                    <time datetime={post.data.pubDate.toISOString()}>
+                      {formatDate(post.data.pubDate)}
+                    </time>
+                    {post.data.tags.length > 0 && (
+                      <span class="post-tags">
+                        {post.data.tags.slice(0, 2).map(tag => (
+                          <span class="tag">{tag}</span>
+                        ))}
+                      </span>
+                    )}
+                  </div>
+                  <h2 class="post-title">{post.data.title}</h2>
+                  <p class="post-description">{post.data.description}</p>
+                </div>
+              </a>
+            </article>
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .blog-hero {
+    padding-top: 120px;
+    padding-bottom: 3rem;
+    text-align: center;
+    background: linear-gradient(180deg, #112124 0%, #09090b 100%);
+  }
+
+  .blog-title {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+  }
+
+  .blog-subtitle {
+    font-size: 1.125rem;
+    color: var(--text-muted);
+  }
+
+  .blog-posts {
+    padding: 3rem 0 5rem;
+  }
+
+  .posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 2rem;
+  }
+
+  .post-card {
+    background: var(--bg-glass);
+    border: 1px solid var(--border-subtle);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.4s;
+  }
+
+  .post-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent);
+  }
+
+  .post-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+
+  .post-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+  }
+
+  .post-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .post-content {
+    padding: 1.5rem;
+  }
+
+  .post-meta {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+    font-size: 0.8125rem;
+    color: var(--text-muted);
+  }
+
+  .tag {
+    padding: 0.25rem 0.5rem;
+    background: var(--accent-dim);
+    border-radius: 4px;
+    color: var(--accent);
+    font-size: 0.75rem;
+  }
+
+  .post-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+  }
+
+  .post-description {
+    font-size: 0.9375rem;
+    color: var(--text-secondary);
+  }
+
+  .no-posts {
+    text-align: center;
+    color: var(--text-muted);
+    padding: 3rem;
+  }
+</style>

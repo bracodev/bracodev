@@ -1,0 +1,187 @@
+---
+import '../styles/global.css';
+
+import ContactModal from "../components/ContactModal.astro";
+// import { ClientRouter } from 'astro:transitions';
+
+interface Props {
+  title: string;
+  lang?: 'en' | 'es';
+  description?: string;
+  canonicalUrl?: string;
+  ogImage?: string;
+  ogType?: string;
+  extraCss?: string;
+  alternateUrl?: string;
+}
+
+const { 
+  title, 
+  lang = 'en',
+  description = "Senior Fullstack Developer & DevOps Lead with 16+ years of experience. Building digital experiences with Laravel, Vue.js, Angular, AWS, and AI solutions.",
+  canonicalUrl,
+  ogImage = "/bracodev/hero.webp",
+  ogType = "website",
+  extraCss = ""
+} = Astro.props;
+
+const baseUrl = "https://bracodev.github.io/bracodev";
+const currentPath = Astro.url.pathname;
+const langPath = `/bracodev/${lang}`;
+const finalCanonicalUrl = canonicalUrl ? `${baseUrl}${canonicalUrl}` : `${baseUrl}${currentPath}`;
+const finalOgImage = ogImage.startsWith('http') ? ogImage : `${baseUrl}${ogImage}`;
+
+const otherLang = lang === 'en' ? 'es' : 'en';
+const { alternateUrl } = Astro.props;
+// Build language-switch path
+let otherPath;
+if (alternateUrl) {
+  otherPath = alternateUrl;
+} else if (currentPath.startsWith(`/bracodev/${lang}/`)) {
+  otherPath = currentPath.replace(`/bracodev/${lang}/`, `/bracodev/${otherLang}/`);
+} else if (currentPath === `/bracodev/${lang}`) {
+  otherPath = `/bracodev/${otherLang}`;
+} else {
+  otherPath = `/bracodev/${otherLang}`;
+}
+---
+
+<!doctype html>
+<html lang={lang}>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <meta name="author" content="Brayan Rincón">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href={finalCanonicalUrl}>
+  <!-- <ClientRouter /> -->
+  
+  <meta property="og:title" content={title}>
+  <meta property="og:description" content={description}>
+  <meta property="og:type" content={ogType}>
+  <meta property="og:site_name" content="BRACODEV">
+  <meta property="og:url" content={finalCanonicalUrl}>
+  <meta property="og:image" content={finalOgImage}>
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content={title}>
+  <meta name="twitter:description" content={description}>
+  
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-WXVNKDRF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'GTM-WXVNKDRF');
+  </script>
+  <meta name="google-site-verification" content="TNSMmXQ6hR2uyYVpNK3_eIvXpfxg5WdST5dQPUYlSFI" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  {extraCss && <link rel="stylesheet" href={`/bracodev${extraCss}`}>}
+  
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": `${baseUrl}/#website`,
+        "url": `${baseUrl}/`,
+        "name": "BRACODEV",
+        "description": "Senior Fullstack Developer & DevOps Lead. Building digital experiences with Laravel, Vue.js, AWS, and AI.",
+        "publisher": { "@id": `${baseUrl}/#organization` }
+      },
+      {
+        "@type": "Organization",
+        "@id": `${baseUrl}/#organization`,
+        "name": "BRACODEV",
+        "url": `${baseUrl}/`,
+        "logo": `${baseUrl}/logo.webp`,
+        "sameAs": ["https://linkedin.com/in/bracodev", "https://github.com/bracodev"]
+      },
+      {
+        "@type": "Person",
+        "@id": `${baseUrl}/#person`,
+        "name": "Brayan Rincón",
+        "alternateName": ["BRACODEV", "bracodev"],
+        "jobTitle": "Software Architect, DevOps Lead & Senior Full-Stack Developer",
+        "url": `${baseUrl}/`,
+        "sameAs": ["https://linkedin.com/in/bracodev", "https://github.com/bracodev"]
+      }
+    ]
+  })} />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href={langPath} class="logo">
+        <img src="/bracodev/logo.webp" alt="BRACODEV" width="140">
+      </a>
+      
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href={`${langPath}#about`}>{lang === 'en' ? 'About' : 'Sobre Mí'}</a>
+        <a href={`${langPath}#skills`}>{lang === 'en' ? 'Stack' : 'Stack'}</a>
+        <a href={`${langPath}#ai`}>{lang === 'en' ? 'AI' : 'IA'}</a>
+        <a href={`${langPath}#what-i-build`}>{lang === 'en' ? 'Services' : 'Servicios'}</a>
+        <a href={`${langPath}/portfolio`}>{lang === 'en' ? 'Portfolio' : 'Portafolio'}</a>
+        <a href={`${langPath}/blog`}>{lang === 'en' ? 'Blog' : 'Blog'}</a>
+      </nav>
+
+      <div style="display: flex; align-items: center; gap: 1rem;">
+        <a href={otherPath} class="lang-btn">{otherLang.toUpperCase()}</a>
+        <a href="mailto:hello@bracodev.com" class="btn btn-primary nav-cta-btn" data-open-contact-modal>Contact Me ↗</a>
+      </div>
+      
+      <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <slot />
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href={langPath}><img src="/bracodev/logo.webp" alt="BRACODEV" width="80"></a>
+      <p style="color: var(--text-muted); font-size: 0.8125rem;">{lang === 'en' ? 'Built with ☕ and code.' : 'Hecho con ☕ y código.'}</p>
+      <p style="text-align: right; color: var(--text-muted); font-size: 0.8125rem;">© 2026 BRACODEV. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- main.js loads GSAP dynamically -->
+  <script is:inline src="/bracodev/main.js"></script>
+  <slot name="extra-scripts" />
+  <ContactModal lang={lang} />
+</body>
+</html>
+
+<style>
+  .lang-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.375rem 0.625rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s;
+  }
+
+  .lang-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+</style>
