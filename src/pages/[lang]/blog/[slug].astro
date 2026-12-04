@@ -8,7 +8,8 @@ export async function getStaticPaths() {
   
   const paths = [];
   for (const lang of langs) {
-    for (const post of posts) {
+    const langPosts = posts.filter(post => post.data.lang === lang);
+    for (const post of langPosts) {
       paths.push({
         params: { lang, slug: post.data.slug },
         props: { post }

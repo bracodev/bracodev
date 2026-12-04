@@ -5,6 +5,7 @@ pubDate: 2026-12-04
 slug: "building-scalable-web-apps"
 tags: ["Architecture", "SOLID", "Scalability", "System Design"]
 heroImage: "building-scalable-web-apps.webp"
+lang: en
 ---
 
 # Building Scalable Web Applications with Modern Architecture
