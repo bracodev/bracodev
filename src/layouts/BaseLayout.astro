@@ -10,6 +10,7 @@ interface Props {
   ogImage?: string;
   ogType?: string;
   extraCss?: string;
+  alternateUrl?: string;
 }
 
 const { 
@@ -29,9 +30,12 @@ const finalCanonicalUrl = canonicalUrl ? `${baseUrl}${canonicalUrl}` : `${baseUr
 const finalOgImage = ogImage.startsWith('http') ? ogImage : `${baseUrl}${ogImage}`;
 
 const otherLang = lang === 'en' ? 'es' : 'en';
+const { alternateUrl } = Astro.props;
 // Build language-switch path
 let otherPath;
-if (currentPath.startsWith(`/bracodev/${lang}/`)) {
+if (alternateUrl) {
+  otherPath = alternateUrl;
+} else if (currentPath.startsWith(`/bracodev/${lang}/`)) {
   otherPath = currentPath.replace(`/bracodev/${lang}/`, `/bracodev/${otherLang}/`);
 } else if (currentPath === `/bracodev/${lang}`) {
   otherPath = `/bracodev/${otherLang}`;

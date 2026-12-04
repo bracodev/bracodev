@@ -35,9 +35,30 @@ const t = {
   en: { back: '← Back to Blog' },
   es: { back: '← Volver al Blog' }
 };
+
+const otherLang = lang === 'en' ? 'es' : 'en';
+
+// Get translated post if exists
+const allPosts = await getCollection('blog');
+const translatedPost = allPosts.find(p => 
+  p.data.lang === otherLang && 
+  (p.data.slug === post.data.slug || 
+   p.data.title === post.data.title ||
+   p.data.description === post.data.description)
+);
+const translatedSlug = translatedPost?.data.slug;
+
+const otherLangPage = translatedSlug 
+  ? `/bracodev/${otherLang}/blog/${translatedSlug}`
+  : `/bracodev/${otherLang}/blog`;
 ---
 
-<BaseLayout title={`${post.data.title} | BRACODEV`} lang={lang} description={post.data.description}>
+<BaseLayout 
+  title={`${post.data.title} | BRACODEV`} 
+  lang={lang} 
+  description={post.data.description}
+  alternateUrl={otherLangPage}
+>
   <article class="blog-post">
     <header class="post-header">
       <div class="container">
