@@ -212,7 +212,7 @@ ul, ol {
 }
 
 .logo img {
-  height: 32px;
+  height: 40px;
   width: auto;
 }
 
@@ -324,8 +324,8 @@ ul, ol {
 }
 
 .hero-title {
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 800;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
   line-height: 1.1;
   margin-bottom: var(--space-sm);
 }
