@@ -1,0 +1,180 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: 'en' } },
+    { params: { lang: 'es' } },
+  ];
+}
+
+const lang = Astro.params.lang as 'en' | 'es';
+
+const translations = {
+  en: {
+    badge: 'FULL-STACK & AI DEVELOPER',
+    title: "Hi, I'm",
+    highlight: 'BRACODEV',
+    roles: 'Senior Fullstack Developer & DevOps Lead',
+    description: 'Building scalable digital experiences with modern technologies specializing in enterprise solutions, cloud architecture, and AI integration.',
+    projects: 'View Projects',
+    github: 'GitHub',
+    aboutLabel: 'ABOUT ME',
+    aboutTitle: 'Building robust solutions for complex challenges',
+    aboutText: 'With over 16 years of experience in full-stack development, I specialize in building scalable web applications using Laravel, Vue.js, and cloud infrastructure.',
+    talk: "Let's Talk",
+    skillsLabel: 'MY SKILLS',
+    skillsTitle: 'Technologies I master',
+    projectsLabel: 'FEATURED PROJECTS',
+    projectsTitle: 'Work that speaks for itself',
+    viewMore: 'View More Projects →',
+    aiTitle: 'AI-Enhanced Development',
+    aiSubtitle: 'Building solutions that leverage AI as a force multiplier',
+    aiQuote: "I don't just use AI tools — I engineer them to solve problems.",
+    aiTools: 'Tools I work with',
+    whatILabel: 'WHAT I CAN BUILD',
+    whatITitle: 'From Idea to Reality',
+    whatISubtitle: 'Custom solutions tailored to your business needs, powered by modern technologies and AI.',
+    contactLabel: 'CONTACT',
+    contactTitle: 'Have a project in mind?',
+    contactText: "I'm currently available for freelance projects and full-time opportunities. Let's discuss how I can help bring your vision to life.",
+    contactBtn: 'Get in Touch',
+  },
+  es: {
+    badge: 'DESARROLLADOR FULL-STACK & IA',
+    title: 'Hola, soy',
+    highlight: 'BRACODEV',
+    roles: 'Desarrollador Fullstack Senior & DevOps Lead',
+    description: 'Creando experiencias digitales escalables con tecnologías modernas, especializándome en soluciones empresariales, arquitectura en la nube e integración de IA.',
+    projects: 'Ver Proyectos',
+    github: 'GitHub',
+    aboutLabel: 'SOBRE MÍ',
+    aboutTitle: 'Construyendo soluciones robustas para desafíos complejos',
+    aboutText: 'Con más de 16 años de experiencia en desarrollo fullstack, me especializo en crear aplicaciones web escalables usando Laravel, Vue.js e infraestructura en la nube.',
+    talk: 'Hablemos',
+    skillsLabel: 'MIS HABILIDADES',
+    skillsTitle: 'Tecnologías que domino',
+    projectsLabel: 'PROYECTOS DESTACADOS',
+    projectsTitle: 'Trabajos que hablan por sí mismos',
+    viewMore: 'Ver Más Proyectos →',
+    aiTitle: 'Desarrollo Mejorado con IA',
+    aiSubtitle: 'Creando soluciones que aprovechan la IA como multiplicador de fuerzas',
+    aiQuote: 'No solo uso herramientas de IA — las diseño para resolver problemas.',
+    aiTools: 'Herramientas con las que trabajo',
+    whatILabel: 'QUÉ PUEDO CONSTRUIR',
+    whatITitle: 'De la Idea a la Realidad',
+    whatISubtitle: 'Soluciones personalizadas adaptadas a las necesidades de tu negocio, impulsadas por tecnologías modernas e IA.',
+    contactLabel: 'CONTACTO',
+    contactTitle: '¿Tienes un proyecto en mente?',
+    contactText: 'Actualmente estoy disponible para proyectos freelance y oportunidades de tiempo completo. Discutamos cómo puedo ayudarte a hacer realidad tu visión.',
+    contactBtn: 'Contáctame',
+  }
+};
+
+const t = translations[lang as keyof typeof translations];
+const otherLang = lang === 'en' ? 'es' : 'en';
+---
+
+<BaseLayout title={`BRACODEV | ${lang === 'en' ? 'Full-Stack & AI Developer' : 'Desarrollador Full-Stack & IA'}`} lang={lang}>
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-content-centered">
+        <span class="badge">{t.badge}</span>
+        
+        <h1 class="hero-title">{t.title} <span class="highlight">{t.highlight}</span></h1>
+        
+        <p class="hero-roles">{t.roles}</p>
+        
+        <p class="hero-description">{t.description}</p>
+        
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">{t.projects} ↗</a>
+          <a href="https://github.com/bracodev" target="_blank" rel="noopener" class="btn btn-outline">{t.github}</a>
+          <a href={`/bracodev/${otherLang}`} class="btn btn-outline">{lang === 'en' ? 'Español' : 'English'}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-content" style="text-align: center; max-width: 800px; margin: 0 auto;">
+      <span class="section-label">{t.aboutLabel}</span>
+      <h2 class="section-title">{t.aboutTitle}</h2>
+      <p class="about-text">{t.aboutText}</p>
+      <a href="#contact" class="btn btn-outline">{t.talk}</a>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="skills-header">
+        <span class="section-label">{t.skillsLabel}</span>
+        <h2 class="section-title">{t.skillsTitle}</h2>
+      </div>
+      <div class="tech-badges-grid">
+        <span class="tech-badge"><span class="tech-dot"></span>Laravel</span>
+        <span class="tech-badge"><span class="tech-dot"></span>PHP</span>
+        <span class="tech-badge"><span class="tech-dot"></span>Vue.js</span>
+        <span class="tech-badge"><span class="tech-dot"></span>TypeScript</span>
+        <span class="tech-badge"><span class="tech-dot"></span>Node.js</span>
+        <span class="tech-badge"><span class="tech-dot"></span>Angular</span>
+        <span class="tech-badge"><span class="tech-dot"></span>AWS</span>
+        <span class="tech-badge"><span class="tech-dot"></span>Docker</span>
+        <span class="tech-badge"><span class="tech-dot"></span>MySQL</span>
+        <span class="tech-badge"><span class="tech-dot"></span>PostgreSQL</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="projects-header">
+        <span class="section-label">{t.projectsLabel}</span>
+        <h2 class="section-title">{t.projectsTitle}</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="portfolio-project-card">
+          <div class="project-number">01</div>
+          <div class="project-content">
+            <h3 class="project-title">Tim Hortons Panamá</h3>
+            <p class="project-desc">Enterprise e-commerce platform for Panama's largest coffee chain.</p>
+            <div class="project-tech"><span class="tech-badge"><span class="tech-dot"></span>Laravel</span></div>
+          </div>
+        </article>
+        <article class="portfolio-project-card">
+          <div class="project-number">02</div>
+          <div class="project-content">
+            <h3 class="project-title">Kuentro</h3>
+            <p class="project-desc">Real-time fundraising and donor management platform.</p>
+            <div class="project-tech"><span class="tech-badge"><span class="tech-dot"></span>Laravel</span></div>
+          </div>
+        </article>
+      </div>
+      <div style="text-align: center; margin-top: 2rem;">
+        <a href={`/bracodev/${lang}/portfolio`} class="view-more-btn">{t.viewMore}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="ai-section" id="ai">
+    <div class="container">
+      <div class="ai-header" style="text-align: center; margin-bottom: 3rem;">
+        <h2 style="font-size: 2rem; color: var(--text-primary);">{t.aiTitle}</h2>
+        <p style="color: var(--text-secondary); font-size: 1.125rem;">{t.aiSubtitle}</p>
+        <blockquote style="font-size: 1.25rem; font-style: italic; color: var(--accent); margin: 1rem 0;">{t.aiQuote}</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" style="background: #0f0f12;">
+    <div class="container contact-grid">
+      <div class="contact-content">
+        <span class="section-label">{t.contactLabel}</span>
+        <h2 class="contact-title">{t.contactTitle}</h2>
+        <p class="contact-text">{t.contactText}</p>
+        <a href="mailto:hello@bracodev.com" class="btn btn-primary">{t.contactBtn}</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
