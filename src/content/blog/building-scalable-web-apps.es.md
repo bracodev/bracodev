@@ -6,6 +6,7 @@ slug: "construir-aplicaciones-web-escalables"
 tags: ["Arquitectura", "SOLID", "Escalabilidad", "Diseño de Sistemas"]
 heroImage: "building-scalable-web-apps.webp"
 lang: es
+translationGroup: "building-scalable-web-apps"
 ---
 
 # Cómo construir aplicaciones web escalables con arquitectura moderna

@@ -6,6 +6,7 @@ slug: "building-scalable-web-apps"
 tags: ["Architecture", "SOLID", "Scalability", "System Design"]
 heroImage: "building-scalable-web-apps.webp"
 lang: en
+translationGroup: "building-scalable-web-apps"
 ---
 
 # Building Scalable Web Applications with Modern Architecture

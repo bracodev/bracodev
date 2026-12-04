@@ -42,9 +42,7 @@ const otherLang = lang === 'en' ? 'es' : 'en';
 const allPosts = await getCollection('blog');
 const translatedPost = allPosts.find(p => 
   p.data.lang === otherLang && 
-  (p.data.slug === post.data.slug || 
-   p.data.title === post.data.title ||
-   p.data.description === post.data.description)
+  p.data.translationGroup === post.data.translationGroup
 );
 const translatedSlug = translatedPost?.data.slug;
 
