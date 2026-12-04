@@ -9,5 +9,8 @@ export default defineConfig({
   server: {
     port: 4040
   },
-  prefetch: false
+  prefetch: false,
+  build: {
+    format: 'file'
+  }
 });

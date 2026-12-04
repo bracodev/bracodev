@@ -1,3 +1,224 @@
----
-return Astro.redirect('/bracodev/en');
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BRACODEV | Loading...</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #09090b;
+      --accent: #22d3ee;
+      --accent-purple: #a855f7;
+      --text-primary: #fafafa;
+      --text-secondary: #a1a1aa;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-primary);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    /* Loading Container */
+    .loading-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Logo */
+    .loading-logo {
+      width: 120px;
+      height: auto;
+      animation: fadeInUp 0.6s ease-out;
+    }
+
+    /* Loader Ring */
+    .loader {
+      width: 60px;
+      height: 60px;
+      position: relative;
+    }
+
+    .loader-ring {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border: 3px solid transparent;
+      border-radius: 50%;
+      animation: spin 1.5s linear infinite;
+    }
+
+    .loader-ring:nth-child(1) {
+      border-top-color: var(--accent);
+      animation-duration: 1.5s;
+    }
+
+    .loader-ring:nth-child(2) {
+      border-right-color: var(--accent-purple);
+      animation-duration: 1.2s;
+      animation-direction: reverse;
+    }
+
+    .loader-ring:nth-child(3) {
+      border-bottom-color: var(--accent);
+      animation-duration: 0.9s;
+    }
+
+    /* Text */
+    .loading-text {
+      color: var(--text-secondary);
+      font-size: 0.875rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    /* Progress bar */
+    .loading-progress {
+      width: 200px;
+      height: 2px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 1px;
+      overflow: hidden;
+    }
+
+    .loading-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--accent-purple));
+      border-radius: 1px;
+      animation: progress 1.5s ease-out forwards;
+    }
+
+    /* Orbs Background */
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .orb-1 {
+      width: 300px;
+      height: 300px;
+      background: rgba(34, 211, 238, 0.1);
+      top: 20%;
+      left: 10%;
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .orb-2 {
+      width: 250px;
+      height: 250px;
+      background: rgba(168, 85, 247, 0.1);
+      bottom: 20%;
+      right: 10%;
+      animation: float 8s ease-in-out infinite reverse;
+    }
+
+    /* Animations */
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    @keyframes progress {
+      0% { width: 0%; }
+      100% { width: 100%; }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(20px, -20px); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Background Orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <div class="loading-container">
+    <!-- Logo -->
+    <img src="/bracodev/logo.webp" alt="BRACODEV" class="loading-logo">
+    
+    <!-- Loader -->
+    <div class="loader">
+      <div class="loader-ring"></div>
+      <div class="loader-ring"></div>
+      <div class="loader-ring"></div>
+    </div>
+    
+    <!-- Text -->
+    <p class="loading-text">Loading...</p>
+    
+    <!-- Progress -->
+    <div class="loading-progress">
+      <div class="loading-progress-bar"></div>
+    </div>
+  </div>
+
+  <script>
+    // Detect browser language
+    var userLang = navigator.language || navigator.userLanguage;
+    var lang = userLang.startsWith('es') ? 'es' : 'en';
+    
+    // Target URL
+    var targetUrl = '/bracodev/' + lang;
+    
+    // Minimum loading time (1.5 seconds)
+    var minLoadTime = 1500;
+    var startTime = Date.now();
+    
+    function tryRedirect() {
+      var elapsed = Date.now() - startTime;
+      if (elapsed >= minLoadTime) {
+        window.location.href = targetUrl;
+      } else {
+        setTimeout(tryRedirect, minLoadTime - elapsed);
+      }
+    }
+    
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', tryRedirect);
+    } else {
+      tryRedirect();
+    }
+  </script>
+</body>
+</html>
