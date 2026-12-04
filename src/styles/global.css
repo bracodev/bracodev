@@ -1123,6 +1123,73 @@ ul, ol {
 }
 
 /* ========================================
+   Build Grid Section
+   ======================================== */
+.what-i-build {
+  padding-block: var(--space-3xl);
+  background-color: var(--bg-primary);
+}
+
+.build-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.build-card {
+  background: #18181b;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.5rem;
+  transition: all 0.3s;
+}
+
+.build-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-4px);
+}
+
+.build-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--accent-dim);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.build-icon svg {
+  stroke: var(--accent);
+}
+
+.build-card h3 {
+  color: var(--text-primary);
+  font-size: 1.125rem;
+  margin-bottom: 0.5rem;
+}
+
+.build-card ul {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+  line-height: 1.8;
+  list-style: none;
+}
+
+.build-card li {
+  position: relative;
+  padding-left: 1.25rem;
+}
+
+.build-card li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+/* ========================================
    AI Section
    ======================================== */
 .ai-section {
@@ -1225,6 +1292,18 @@ ul, ol {
   grid-template-columns: 1fr 1fr 1fr;
   gap: var(--space-xl);
   align-items: center;
+}
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .contact-title {
