@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bracodev.github.io/bracodev/sitemap.xml
