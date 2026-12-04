@@ -1,5 +1,7 @@
 ---
 import '../styles/global.css';
+
+import ContactModal from "../components/ContactModal.astro";
 // import { ClientRouter } from 'astro:transitions';
 
 interface Props {
@@ -125,13 +127,14 @@ if (alternateUrl) {
         <a href={`${langPath}#about`}>{lang === 'en' ? 'About' : 'Sobre Mí'}</a>
         <a href={`${langPath}#skills`}>{lang === 'en' ? 'Stack' : 'Stack'}</a>
         <a href={`${langPath}#ai`}>{lang === 'en' ? 'AI' : 'IA'}</a>
+        <a href={`${langPath}#what-i-build`}>{lang === 'en' ? 'Services' : 'Servicios'}</a>
         <a href={`${langPath}/portfolio`}>{lang === 'en' ? 'Portfolio' : 'Portafolio'}</a>
         <a href={`${langPath}/blog`}>{lang === 'en' ? 'Blog' : 'Blog'}</a>
       </nav>
 
       <div style="display: flex; align-items: center; gap: 1rem;">
         <a href={otherPath} class="lang-btn">{otherLang.toUpperCase()}</a>
-        <a href="mailto:hello@bracodev.com" class="btn btn-primary nav-cta">Contact Me ↗</a>
+        <a href="mailto:hello@bracodev.com" class="btn btn-primary nav-cta-btn" data-open-contact-modal>Contact Me ↗</a>
       </div>
       
       <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
@@ -154,11 +157,10 @@ if (alternateUrl) {
     </div>
   </footer>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+  <!-- main.js loads GSAP dynamically -->
   <script is:inline src="/bracodev/main.js"></script>
   <slot name="extra-scripts" />
+  <ContactModal lang={lang} />
 </body>
 </html>
 
