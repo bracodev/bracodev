@@ -595,6 +595,32 @@
             }
         }
 
+        /* Load More Button */
+        .load-more-btn {
+            display: block;
+            margin: 2rem auto;
+            padding: 0.875rem 2rem;
+            background: var(--bg-card);
+            border: 1px solid var(--accent);
+            border-radius: 12px;
+            color: var(--accent);
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .load-more-btn:hover {
+            background: var(--accent);
+            color: var(--bg-primary);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px -8px rgba(34, 211, 238, 0.3);
+        }
+
+        .load-more-btn.hidden {
+            display: none;
+        }
+
         /* Animations */
         @keyframes fadeInUp {
             from {
@@ -634,7 +660,7 @@
                 <img src="./avatar-2.webp" alt="Brayan Rincón" class="avatar" width="240" height="240" fetchpriority="high" loading="eager">
                 <img src="./logo.webp" alt="BRACODEV" class="logo" width="120" height="40">
             </div>
-                <div class="header-info">
+            <div class="header-info">
                     <h1>Brayan Rincón</h1>
                     <p class="subtitle">Software Architect &middot; DevOps Lead &middot; Senior Fullstack Developer</p>
                     <p class="about-text">Senior Fullstack Developer and DevOps Lead with 16+ years of experience building scalable web applications. Specialized in Laravel, Vue.js, Angular, AWS, and enterprise solutions. Expert in payment gateway integration, cloud architecture, and AI-enhanced development.</p>
@@ -709,6 +735,7 @@
             <div class="projects-grid" id="projectsGrid">
                 <!-- Los proyectos se renderizan aquí -->
             </div>
+            <button class="load-more-btn" id="loadMoreBtn" onclick="loadMoreProjects()">Load More Projects</button>
             <div class="no-results hidden" id="noResults" role="status">
                 <svg class="no-results-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
                     <path d="m21 21-4.35-4.35M8 11h6M11 8h6M11 14h6M8 17h.01"/>
@@ -965,9 +992,30 @@
             filterProjects();
         }
 
-        // Inicializar
-        document.getElementById('projectsGrid').innerHTML = projectsData.map(renderProject).join('');
-        document.getElementById('projectsCount').textContent = `${projectsData.length} projects`;
+        function loadMoreProjects() {
+            const hiddenCards = document.querySelectorAll('.project-card.hidden');
+            hiddenCards.forEach(card => {
+                card.classList.remove('hidden');
+            });
+            document.getElementById('loadMoreBtn').classList.add('hidden');
+        }
+
+        function initProjects() {
+            const allCards = projectsData.map((project, index) => {
+                const card = renderProject(project);
+                return index >= 4 ? card.replace('class="project-card"', 'class="project-card hidden"') : card;
+            });
+            document.getElementById('projectsGrid').innerHTML = allCards.join('');
+            
+            const visibleCount = Math.min(4, projectsData.length);
+            document.getElementById('projectsCount').textContent = `${visibleCount} of ${projectsData.length} projects`;
+            
+            if (projectsData.length <= 4) {
+                document.getElementById('loadMoreBtn').classList.add('hidden');
+            }
+        }
+
+        initProjects();
         renderFilters();
     </script>
 </body>
