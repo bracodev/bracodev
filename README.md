@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=22d3ee&height=200&section=header&text=Brayan%20Rinc%C3%B3n&fontSize=60&animation=fadeIn&fontAlignY=35" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=22d3ee&height=220&section=header&text=Brayan%20Rinc%C3%B3n&fontSize=60&animation=fadeIn&fontAlignY=35" />
 </h1>
 
 <p align="center">
@@ -7,27 +7,27 @@
 </p>
 
 <p align="center" style="margin: 1rem 0;">
-  Building scalable solutions and leading digital transformation ✨
+  Building scalable solutions and leading digital transformation
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/bracodev">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn" />
   </a>
   <a href="https://gitlab.com/bracodev">
-    <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
+    <img src="https://img.shields.io/badge/GitLab-FC6D26?logo=gitlab&logoColor=white&style=for-the-badge" alt="GitLab" />
   </a>
   <a href="https://github.com/bracodev">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge" alt="GitHub" />
   </a>
-  <a href="mailto:brayan262@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://bracodev.github.io/portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-FF5722?logo=globe&logoColor=white&style=for-the-badge" alt="Portfolio" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=bracodev&style=flat-square&color=22d3ee&label=Profile%20Views" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Available-for%20Hire-22d3ee?style=flat-square" alt="Available for Hire" />
+  <img src="https://img.shields.io/badge/Profile%20Views-22d3ee?logo=eye&logoColor=09090b&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Available%20for%20Hire-22d3ee?logo=briefcase&logoColor=09090b&style=for-the-badge" alt="Available for Hire" />
 </p>
 
 <p align="center">
@@ -40,191 +40,90 @@
 
 ---
 
-## 🛠️ Tech Stack
+<div align="center">
 
-<table>
-<tr>
-<td valign="top" width="25%">
+### Tech Stack
 
-### 💻 Backend
-![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?&style=flat&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?&style=flat&logo=php&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-%2343393.svg?&style=flat&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?&style=flat&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23512BD4.svg?&style=flat&logo=csharp&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white&style=for-the-badge)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white&style=for-the-badge)
+![Quasar](https://img.shields.io/badge/Quasar-1976D2?logo=quasar&logoColor=white&style=for-the-badge)
+![Vuetify](https://img.shields.io/badge/Vuetify-1867C5?logo=vuetify&logoColor=white&style=for-the-badge)
+![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?logo=nuxt&logoColor=white&style=for-the-badge)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white&style=for-the-badge)
+![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?logo=tailwind-css&logoColor=white&style=for-the-badge)
+![Astro](https://img.shields.io/badge/Astro-FF5F03?logo=astro&logoColor=white&style=for-the-badge)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=for-the-badge)
 
-</td>
-<td valign="top" width="25%">
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white&style=for-the-badge)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
+![VB.NET](https://img.shields.io/badge/VB.NET-512BD4?logo=dotnet&logoColor=white&style=for-the-badge)
+![Delphi](https://img.shields.io/badge/Delphi-EE1F35?logo=embarcadero&logoColor=white&style=for-the-badge)
 
-### 🎨 Frontend
-![Vue.js](https://img.shields.io/badge/Vue.js-%234FC08D.svg?&style=flat&logo=vuedotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?&style=flat&logo=angular&logoColor=white)
-![Quasar](https://img.shields.io/badge/Quasar-%1976D2.svg?&style=flat&logo=quasar&logoColor=white)
-![React](https://img.shields.io/badge/React-%2320232a.svg?&style=flat&logo=react&logoColor=%2361DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?&style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?&style=flat&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white&style=for-the-badge)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A048?logo=mongodb&logoColor=white&style=for-the-badge)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white&style=for-the-badge)
+![Qdrant](https://img.shields.io/badge/Qdrant-000000?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZEROQjRDIiBzdHJva2Utd2lkdGg9IjIiPjxwYXRoIGQ9Ik0xMS45IDMuN2w0LjEgNi41SDZMNTEuOSAzLjdoMy41bC0uOSA0LjNsLTEuMiAxLjVsLS4yIDEuM3Y0LjNsLS41IDEuNWgyLjFsLS41LTEuNXYtMy4zTDEzLjggMTJ2LTRsMS0zLjV6bTAgMTMuNXYtNi41bC0uOS0xLjVsLTEtMS41di01bC0uNS0uOC0xLjItMS44di03bC01IDcuN2w4IDEydjJoMTB6Ii8+PC9zdmc+&style=for-the-badge)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?logo=amazonaws&logoColor=white&style=for-the-badge)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=white&style=for-the-badge)
 
-</td>
-<td valign="top" width="25%">
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white&style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white&style=for-the-badge)
 
-### ☁️ Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-%23232F3E.svg?&style=flat&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?&style=flat&logo=docker&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?&style=flat&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-%FC6D26.svg?&style=flat&logo=gitlab&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-%23009639.svg?&style=flat&logo=nginx&logoColor=white)
-
-</td>
-<td valign="top" width="25%">
-
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?&style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?&style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?&style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DD0031.svg?&style=flat&logo=redis&logoColor=white)
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
+
+<div align="center">
+
+### What I Do
 
 | Role | Focus |
-|------|-------|
-| 🚀 **DevOps Lead & Senior Developer** | Payment gateway integration, AWS infrastructure, cost optimization, CI/CD pipelines |
-| 🎯 **Product Owner & Software Architect** | Fullstack development with Laravel, Vue.js, Docker |
-| 💻 **Senior Fullstack Developer** | Scalable architecture, RESTful APIs, WordPress |
-| 🔧 **Backend Developer (PHP)** | CRM integration (Axapta ↔ HubSpot), RESTful APIs with Laravel/Yii2/Symfony, Vue3 + TypeScript |
-| 👥 **Fullstack Developer & Lead** | Built custom PHP framework, WordPress development, SEO strategy, team leadership |
-| 💰 **Senior Web Developer** | Payment gateway integration (BOD, InstaPago), Amazon services, server administration |
-| 🖥️ **.NET Developer** | Desktop apps with VB.NET, SAINT software integration |
+|:-----|:------|
+| **Software Architect** | System design, scalable architecture, databases, API design |
+| **DevOps Lead** | CI/CD pipelines, AWS infrastructure, cost optimization |
+| **Senior Fullstack Developer** | Laravel, Vue.js + TypeScript, Node.js, WordPress |
+| **AI-Enhanced Developer** | Claude Code, CodeGPT, custom AI agents, skill engineering |
+
+</div>
 
 ---
 
-## 🧠 AI-Enhanced Development
+### Featured Projects
 
-> *"I don't just use AI tools — I engineer them to solve problems."*
+- **[Tim Hortons Panamá](https://timhortons.com.pa/)** — Cloud architecture & high availability · Angular · AWS
+- **[Kuentro](https://kuentro.com)** — Fintech platform with payment gateway integration · Laravel · Vue.js
+- **[FlexPark](https://flexpark.es)** — Parking management platform with real-time analytics · Vue.js · Node.js
+- **[AZA](https://aza.lawyer/)** — Legal portal with Vue.js, CRS HubSpot & Zapier · Vue.js
+- **[Diggerso Group](https://digersogroup.com)** — Financial services platform, loans & credit repair · WordPress
+- **[Brands Solution](https://brands-solutions.com)** — Corporate website with WordPress & Elementor · WordPress
 
-<table>
-<tr>
-<td valign="top" width="50%">
-
-### Intelligent Development
-Building solutions that leverage AI as a force multiplier — not just as a tool, but as a collaborative partner in the development lifecycle.
-
-**Core Capabilities:**
-- 🎯 **Context-Aware Development** — Preserving and retrieving project knowledge across sessions for autonomous AI agents
-- 🔄 **Agent Orchestration** — Designing multi-agent workflows that delegate tasks with clear responsibilities and escalation paths
-- 🛠️ **Custom Skill Creation** — Building reusable AI capabilities for specific domains (AWS services, Laravel patterns, Vue components, AWS CDK)
-- 📜 **Instruction Engineering** — Writing precise rules, prompts, and constraints that guide AI behavior consistently and safely
-
-</td>
-<td valign="top" width="50%">
-
-### Engineering AI Systems
-Transforming complex requirements into autonomous, reliable, and measurable AI-driven solutions.
-
-**What I Build:**
-- ⚡ **Custom CLI Commands** — Wrapping multi-step processes into single, executable actions
-- 🧩 **MCP Servers** — Integration endpoints connecting AI agents to AWS, databases, APIs, and external services
-- 🧠 **Agent Architectures** — Orchestrated AI workers with defined roles, memory management, and task handoff
-- 📐 **Skill Pipelines** — Chains of capabilities that handle end-to-end workflows autonomously
-- 🔧 **Rules & Guardrails** — Safety nets ensuring AI outputs align with project standards and security policies
-
-</td>
-</tr>
-</table>
-
-**Tools I work with:** Claude Code, OpenCode, Cursor, Windsurf, GitHub Copilot
+[See full portfolio →](https://bracodev.github.io)
 
 ---
 
-## Featured Projects
+<div align="center">
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [Tim Hortons Panamá](https://timhortons.com.pa) | Cloud architecture & high availability | ![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg) ![AWS](https://img.shields.io/badge/AWS-%23232F3E.svg) |
-| [Kuentro](https://kuentro.com) | Fintech platform with payment gateway integration | ![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg) ![Vue.js](https://img.shields.io/badge/Vue.js-%234FC08D.svg) |
-| [FlexPark](https://flexpark.es) | Parking management platform with real-time analytics | ![Vue.js](https://img.shields.io/badge/Vue.js-%234FC08D.svg) ![Node.js](https://img.shields.io/badge/Node.js-%2343393.svg) |
-| [AZA](https://aza.lawyer/) | Legal portal with Vue.js, CRM HubSpot & Zapier | ![Vue.js](https://img.shields.io/badge/Vue.js-%234FC08D.svg) |
-| [Digerso Group](https://digersogroup.com) | Financial services platform, loans & credit repair | ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg) |
-| [Brands Solution](https://brands-solutions.com) | Corporate website with WordPress & Elementor | ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg) |
-
-[See all projects in the Portfolio →](examples/portfolio.html)
-
----
-
-## 📋 Skills
-
-### 🏗️ Architecture & Patterns
-![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-%23007ACC.svg?&style=flat)
-![Microservices](https://img.shields.io/badge/Microservices-%2361DAFB.svg?&style=flat)
-![RESTful API](https://img.shields.io/badge/REST-%23FF6B6B.svg?&style=flat)
-![GraphQL](https://img.shields.io/badge/GraphQL-%23E10098.svg?&style=flat)
-![SOLID](https://img.shields.io/badge/SOLID-%2300D9FF.svg?&style=flat)
-
-### 📊 Project Management
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat)
-![ClickUp](https://img.shields.io/badge/ClickUp-EB3449?style=flat)
-![Asana](https://img.shields.io/badge/Asana-F06A6A?style=flat)
-![Trello](https://img.shields.io/badge/Trello-0079BF?style=flat)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat)
-
-### WordPress Development
-![WordPress](https://img.shields.io/badge/WordPress-117AC9?style=flat)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-9659EF?style=flat)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat)
-![Theme Dev](https://img.shields.io/badge/Theme_Dev-117AC9?style=flat)
-![Plugin Dev](https://img.shields.io/badge/Plugin_Dev-117AC9?style=flat)
-![Elementor Widgets](https://img.shields.io/badge/Elementor_Widgets-92003B?style=flat)
-
-### 🎨 Design & Collaboration
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?&style=flat&logo=figma&logoColor=white)
-![Miro](https://img.shields.io/badge/Miro-%23050038.svg?&style=flat&logo=miro&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-%234A154B.svg?&style=flat&logo=slack&logoColor=white)
-![Zoom](https://img.shields.io/badge/Zoom-%232D8CFF.svg?&style=flat&logo=zoom&logoColor=white)
-
-### 🤖 AI-Powered Development
-![Claude Code](https://img.shields.io/badge/Claude_Code-FF6B6B?style=flat)
-![OpenCode](https://img.shields.io/badge/OpenCode-7C3AED?style=flat)
-![Cursor](https://img.shields.io/badge/Cursor-1B1B1B?style=flat)
-![Windsurf](https://img.shields.io/badge/Windsurf-1E3A5F?style=flat)
-![GitHub%20Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat)
-
-### ⚡ Agent & Skill Engineering
-![Skill%20Creation](https://img.shields.io/badge/Skill_Creation-10B981?style=flat)
-![Rules%20%26%20Instructions](https://img.shields.io/badge/Rules_%26_Instructions-F59E0B?style=flat)
-![Agent%20Orchestration](https://img.shields.io/badge/Agent_Orchestration-EC4899?style=flat)
-![MCP%20Server](https://img.shields.io/badge/MCP_Server-8B5CF6?style=flat)
-![Prompts%20Engineering](https://img.shields.io/badge/Prompt_Engineering-06B6D4?style=flat)
-![Context%20Management](https://img.shields.io/badge/Context_Management-84CC16?style=flat)
-
-### 📝 Methodologies
-Scrum · Kanban · Agile · DevOps · CI/CD
-
-### 🔧 Other Tools
-WordPress · WooCommerce · Elementor · C# · VB.NET · UI/UX Design
-
----
-
-## Let's Work Together ☕
+### Skills
 
 <p align="center">
-  <br />
-  <a href="mailto:brayan262@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-%23EF4444?style=for-the-badge&logo=gmail&logoColor=white&label=Email%20Me" />
-  </a>
-  <a href="https://linkedin.com/in/bracodev">
-    <img src="https://img.shields.io/badge/LinkedIn_Message-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white&label=LinkedIn" />
-  </a>
+
+![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white&style=for-the-badge)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white&style=for-the-badge)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white&style=for-the-badge)
+![OpenCode](https://img.shields.io/badge/OpenCode-18181B?logo=opencode&logoColor=white&style=for-the-badge)
+![Antigravity](https://img.shields.io/badge/Antigravity-0F172A?logo=moon&logoColor=white&style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white&style=for-the-badge)
+
 </p>
 
-<p align="center" style="color: #71717a; font-size: 0.875rem;">
-  Open to freelance projects, full-time opportunities, and consulting roles.
-</p>
+</div>
 
----
 
 <p align="center">
-  <em>Built with ☕ and code • 2011 - 2026</em>
+Open to freelance projects, full-time opportunities, and consulting roles.</p>
+<p align="center">
+Built with code · 2011 - 2026
 </p>
