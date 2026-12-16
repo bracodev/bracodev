@@ -11,6 +11,12 @@
 </p>
 
 <p align="center">
+  <a href="https://braco.dev">
+    <img src="https://img.shields.io/badge/Website-braco.dev-22d3ee?logo=googlechrome&logoColor=09090b&style=for-the-badge" alt="Website braco.dev" />
+  </a>
+  <a href="mailto:hi@braco.dev">
+    <img src="https://img.shields.io/badge/Email-hi%40braco.dev-06b6d4?logo=gmail&logoColor=white&style=for-the-badge" alt="Email hi@braco.dev" />
+  </a>
   <a href="https://linkedin.com/in/bracodev">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn" />
   </a>
@@ -20,8 +26,8 @@
   <a href="https://github.com/bracodev">
     <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge" alt="GitHub" />
   </a>
-  <a href="https://bracodev.github.io/portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?logo=globe&logoColor=white&style=for-the-badge" alt="Portfolio" />
+  <a href="https://github.com/bracodev-ia">
+    <img src="https://img.shields.io/badge/BRACODEV_IA-09090b?logo=github&logoColor=22d3ee&style=for-the-badge" alt="BRACODEV IA" />
   </a>
 </p>
 
@@ -80,14 +86,27 @@
 
 ### What I Do
 
-| Role | Focus |
-|:-----|:------|
-| **Software Architect** | System design, scalable architecture, databases, API design |
-| **DevOps Lead** | CI/CD pipelines, AWS infrastructure, cost optimization |
-| **Senior Fullstack Developer** | Laravel, Vue.js + TypeScript, Node.js, WordPress |
-| **AI-Enhanced Developer** | Claude Code, CodeGPT, custom AI agents, skill engineering |
+| Role                           | Focus                                                       |
+| :----------------------------- | :---------------------------------------------------------- |
+| **Software Architect**         | System design, scalable architecture, databases, API design |
+| **DevOps Lead**                | CI/CD pipelines, AWS infrastructure, cost optimization      |
+| **Senior Fullstack Developer** | Laravel, Vue.js + TypeScript, Node.js, WordPress            |
+| **AI-Enhanced Developer**      | OpenCode, Claude Code, custom AI agents, skill engineering  |
 
 </div>
+
+---
+
+### AI & Open-Source Ecosystem (`@bracodev-ia`)
+
+Modular AI coding agent skills, static DevOps auditors, and compact local LLM configurations maintained under **[BRACODEV IA](https://github.com/bracodev-ia)**:
+
+- **[bdev-sql-nplus1-sniffer](https://github.com/bracodev-ia/bdev-sql-nplus1-sniffer)** — Static analysis skill to detect and resolve SQL N+1 query bottlenecks inside application loops.
+- **[bdev-env-drift-auditor](https://github.com/bracodev-ia/bdev-env-drift-auditor)** — DevOps coding rule and skill auditing environment variable lookups against `.env.example` templates.
+- **[bdev-migration-rollback-verifier](https://github.com/bracodev-ia/bdev-migration-rollback-verifier)** — Verifies database migrations for reversible rollback paths and flags destructive operations.
+- **[llm-agents-compacts](https://github.com/bracodev-ia/llm-agents-compacts)** — Compact Ollama Modelfiles and OpenCode provider setups for low-latency local coding agents.
+
+[Explore Open Source Hub →](https://braco.dev/en/open-source)
 
 ---
 
@@ -100,7 +119,7 @@
 - **[Diggerso Group](https://digersogroup.com)** — Financial services platform, loans & credit repair · WordPress
 - **[Brands Solution](https://brands-solutions.com)** — Corporate website with WordPress & Elementor · WordPress
 
-[See full portfolio →](https://bracodev.github.io)
+[See full portfolio →](https://braco.dev/en/portfolio)
 
 ---
 
@@ -121,9 +140,9 @@
 
 </div>
 
-
 <p align="center">
-Open to freelance projects, full-time opportunities, and consulting roles.</p>
+  Open to freelance projects, full-time opportunities, and consulting roles · <a href="mailto:hi@braco.dev">hi@braco.dev</a>
+</p>
 <p align="center">
-Built with code · 2011 - 2026
+  Built with code · 2011 - 2026
 </p>
