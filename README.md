@@ -11,7 +11,11 @@
 </p>
 
 <p align="center">
-  <a href="https://braco.dev/en">EN</a> · <a href="https://braco.dev/es">ES</a> · <a href="https://braco.dev/en/blog">Blog</a> · <a href="https://braco.dev/en/open-source">Open Source</a> · <a href="https://braco.dev/en/portfolio">Portfolio</a>
+  <a href="./README.es.md">Español</a> · <strong>English</strong>
+</p>
+
+<p align="center">
+  <a href="https://braco.dev/en">🌐 braco.dev</a> · <a href="https://braco.dev/en/blog">Blog</a> · <a href="https://braco.dev/en/open-source">Open Source</a> · <a href="https://braco.dev/en/portfolio">Portfolio</a>
 </p>
 
 <p align="center">
