@@ -1,0 +1,21 @@
+{
+  "globs": [
+    "README.md",
+    "README.es.md",
+    "AGENTS.md"
+  ],
+  "ignores": [
+    "brand/**",
+    "node_modules/**"
+  ],
+  "config": {
+    "default": true,
+    "MD001": false,
+    "MD013": false,
+    "MD024": {
+      "siblings_only": true
+    },
+    "MD033": false,
+    "MD041": false
+  }
+}
