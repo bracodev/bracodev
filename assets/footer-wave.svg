@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128" role="img" aria-label="BRACODEV Footer">
+  <defs>
+    <linearGradient id="footerGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <linearGradient id="footerWaveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="50%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <filter id="footerOrbBlurFilter" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="50" />
+    </filter>
+    <clipPath id="footerClipMask">
+      <rect x="0" y="0" width="1200" height="128" rx="16" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footerClipMask)">
+    <rect x="0" y="0" width="1200" height="128" fill="#09090b" />
+    <circle cx="220" cy="108" r="110" fill="#22d3ee" fill-opacity="0.14" filter="url(#footerOrbBlurFilter)" />
+    <circle cx="980" cy="108" r="110" fill="#a855f7" fill-opacity="0.14" filter="url(#footerOrbBlurFilter)" />
+    <path d="M0,0 L1200,0 L1200,46 C980,82 780,18 540,52 C320,84 150,24 0,46 Z" fill="url(#footerWaveGradient)" fill-opacity="0.24" />
+    <path d="M0,0 L1200,0 L1200,28 C960,54 740,10 500,34 C280,56 120,18 0,30 Z" fill="#18181b" fill-opacity="0.72" />
+    <path d="M0,30 C120,18 280,56 500,34 C740,10 960,54 1200,28" fill="none" stroke="url(#footerGradient)" stroke-width="1.5" stroke-opacity="0.85" />
+    <text x="600" y="92" text-anchor="middle" font-family="&#39;JetBrains Mono&#39;, &#39;Fira Code&#39;, monospace" font-size="13" font-weight="500" letter-spacing="0.8">
+      <tspan fill="#fafafa">BRACODEV</tspan>
+      <tspan fill="#71717a">  ·  </tspan>
+      <tspan fill="#22d3ee">braco.dev</tspan>
+      <tspan fill="#71717a">  ·  </tspan>
+      <tspan fill="#a1a1aa">hi@braco.dev</tspan>
+      <tspan fill="#71717a">  ·  </tspan>
+      <tspan fill="#a1a1aa">dev@braco.dev</tspan>
+    </text>
+    <rect x="0" y="124" width="1200" height="4" fill="url(#footerGradient)" />
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="127" rx="15.5" fill="none" stroke="#27272a" stroke-width="1" />
+</svg>
