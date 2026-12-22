@@ -70,7 +70,7 @@ Open-source skills, DevOps rules, and compact LLM setups under **[BRACODEV IA](h
 - **[Tim Hortons Panamá](https://timhortons.com.pa/)** — High-availability e-commerce cloud architecture <br/>`Angular` · `Spring Boot` · `AWS`
 - **[Kuentro](https://kuentro.com)** — Fintech platform, microservices & payment integrations <br/>`Laravel` · `CodeIgniter` · `VueJS` · `Node.js` · `AWS`
 - **[FlexPark](https://flexpark.es)** — Real-time parking management & analytics platform<br/>`Vue.js` · `Node.js`
-- **[AZA](https://aza.lawyer/)** — Legal portal integrated with HubSpot CRM & automation <br/> `WordPress` · `VueJs` · `Quazar` · `HubSpot`
+- **[AZA](https://aza.lawyer/)** — Legal portal integrated with HubSpot CRM & automation <br/> `WordPress` · `VueJs` · `Quasar` · `HubSpot`
 - **Product Owner · MegaCreativo** — Led end-to-end digital delivery (branding, websites, and custom process-management apps), automating workflows for time savings and financial benefits while coordinating Development, Marketing, and Design teams.<br/>`Laravel` · `VueJS` · `WHM` · `WHMCS`
 
 [Explore full portfolio →](https://braco.dev/en/portfolio)
