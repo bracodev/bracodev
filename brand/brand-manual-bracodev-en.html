@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brand Manual — BRACODEV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-primary: #09090b;
+      --bg-card: #18181b;
+      --bg-modal: #121215;
+      --bg-glass: rgba(24, 24, 27, 0.72);
+      --border: #27272a;
+      --border-subtle: #1f1f23;
+      --text-primary: #fafafa;
+      --text-dialog: #f4f4f5;
+      --text-secondary: #a1a1aa;
+      --text-muted: #71717a;
+      --text-placeholder: #52525b;
+      --accent: #22d3ee;
+      --accent-hover: #06b6d4;
+      --accent-dim: rgba(34, 211, 238, 0.1);
+      --accent-purple: #a855f7;
+      --status-success: #34d399;
+      --status-error: #f87171;
+
+      --color-bg: #09090b;
+      --color-surface: #18181b;
+      --color-primary: #22d3ee;
+      --color-text: #fafafa;
+      --color-text-secondary: #a1a1aa;
+      --color-border: #27272a;
+
+      --gradient-1: linear-gradient(135deg, #22d3ee 0%, #a855f7 100%);
+      --gradient-hero-bg:
+        radial-gradient(ellipse 72% 55% at 14% 0%, rgba(34, 211, 238, 0.16), transparent 64%),
+        radial-gradient(ellipse 70% 58% at 88% 12%, rgba(168, 85, 247, 0.18), transparent 66%),
+        radial-gradient(ellipse 65% 50% at 50% 100%, rgba(168, 85, 247, 0.1), transparent 72%),
+        linear-gradient(180deg, #112124 0%, #141126 36%, #0d0d15 72%, #09090b 100%);
+      --gradient-footer: linear-gradient(90deg, transparent, #22d3ee, #a855f7, transparent);
+
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-primary);
+      background-image: var(--gradient-hero-bg);
+      background-attachment: fixed;
+      color: var(--text-primary);
+      line-height: 1.65;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    *:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .manual-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding-inline: 1.25rem;
+    }
+
+    .hero-header {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      min-height: 410px;
+      display: flex;
+      align-items: center;
+      background:
+        radial-gradient(circle at 16% 22%, rgba(34, 211, 238, 0.22), transparent 48%),
+        radial-gradient(circle at 86% 26%, rgba(168, 85, 247, 0.26), transparent 52%),
+        linear-gradient(180deg, rgba(17, 33, 36, 0.94) 0%, rgba(20, 17, 38, 0.92) 58%, rgba(9, 9, 11, 0.96) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 3.25rem 0;
+      box-shadow: 0 28px 70px -20px rgba(0, 0, 0, 0.82), 0 0 56px -18px rgba(168, 85, 247, 0.28);
+    }
+
+    .hero-header::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--gradient-1);
+    }
+
+    .hero-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(96px);
+      pointer-events: none;
+    }
+
+    .hero-orb-cyan {
+      width: 380px;
+      height: 380px;
+      background: rgba(34, 211, 238, 0.16);
+      top: -110px;
+      left: -80px;
+    }
+
+    .hero-orb-purple {
+      width: 420px;
+      height: 420px;
+      background: rgba(168, 85, 247, 0.18);
+      bottom: -140px;
+      right: -90px;
+    }
+
+    .hero-header .manual-container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .brand-lockup img {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      object-fit: cover;
+      border: 1px solid rgba(34, 211, 238, 0.45);
+      box-shadow: 0 0 24px rgba(34, 211, 238, 0.22);
+      background: var(--bg-card);
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      background: var(--accent-dim);
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      padding: 0.35rem 0.75rem;
+      border-radius: 8px;
+      display: inline-block;
+    }
+
+    h1 {
+      font-size: clamp(2.1rem, 4.6vw, 3.15rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 0.8rem;
+    }
+
+    .hero-highlight {
+      background: var(--gradient-1);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .subtitle {
+      color: var(--text-secondary);
+      max-width: 72ch;
+      margin-bottom: 1.55rem;
+      font-size: 1.04rem;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.84em;
+      color: var(--accent);
+      background: var(--accent-dim);
+      padding: 0.12rem 0.42rem;
+      border-radius: 6px;
+    }
+
+    .color-chip {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.8em;
+      font-weight: 600;
+      padding: 0.14rem 0.5rem;
+      border-radius: 6px;
+      line-height: 1.35;
+      vertical-align: baseline;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .color-chip--light {
+      color: #09090b;
+      border-color: rgba(9, 9, 11, 0.24);
+    }
+
+    .color-chip--dark {
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .print-btn {
+      background: var(--accent);
+      color: var(--bg-primary);
+      border: none;
+      border-radius: 10px;
+      padding: 0.72rem 1.3rem;
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .print-btn:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px -10px rgba(34, 211, 238, 0.5);
+    }
+
+    .link-pill {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      background: rgba(9, 9, 11, 0.82);
+      border: 1px solid var(--border);
+      padding: 0.56rem 0.9rem;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .link-pill:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .palette-section {
+      padding: 3.5rem 0 4.5rem;
+    }
+
+    .full-band {
+      width: 100%;
+      padding: 4.25rem 0;
+      position: relative;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .full-band--surface {
+      background-color: var(--color-surface);
+    }
+
+    .full-band--bg {
+      background-color: var(--color-bg);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      margin-bottom: 0.45rem;
+    }
+
+    h2 {
+      font-size: clamp(1.7rem, 3.4vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.18;
+      color: var(--text-primary);
+    }
+
+    h3 {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 1.5rem 0 0.7rem;
+    }
+
+    .bdev-card {
+      position: relative;
+      overflow: hidden;
+      background: var(--bg-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 1.35rem;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .bdev-card--dark {
+      background: #050507;
+      border-color: var(--border);
+    }
+
+    .bdev-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--gradient-1);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .bdev-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--accent);
+      box-shadow: 0 24px 48px -14px rgba(0, 0, 0, 0.65), 0 0 0 1px var(--accent);
+    }
+
+    .bdev-card:hover::before { opacity: 1; }
+
+    .card-num {
+      position: absolute;
+      top: 1rem;
+      right: 1.15rem;
+      font-family: var(--font-mono);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      line-height: 1;
+      opacity: 0.65;
+    }
+
+    .swatches-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+      gap: 1rem;
+    }
+
+    .swatch-card { padding: 0; }
+    .swatch-preview { height: 76px; border-bottom: 1px solid var(--border); flex-shrink: 0; }
+    .swatch-body { padding: 0.9rem 1rem; flex: 1; }
+    .swatch-name { font-weight: 700; font-size: 0.95rem; }
+    .swatch-token { font-family: var(--font-mono); font-size: 0.74rem; color: var(--accent); margin: 0.22rem 0; word-break: break-word; }
+    .swatch-value { font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-secondary); word-break: break-word; }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.15rem;
+      align-items: stretch;
+    }
+
+    @media (max-width: 768px) {
+      .info-grid { grid-template-columns: 1fr; }
+    }
+
+    .info-card h3 { margin-top: 0; padding-right: 2.5rem; }
+    .info-card ul, .rule-list { padding-left: 1.2rem; color: var(--text-secondary); font-size: 0.93rem; }
+    .info-card li, .rule-list li { margin-bottom: 0.5rem; }
+
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin-top: auto;
+      padding-top: 0.75rem;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      transition: gap 0.25s ease;
+    }
+
+    .card-link:hover { gap: 0.75rem; }
+
+    .tech-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: auto;
+      padding-top: 0.9rem;
+    }
+
+    .tech-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.42rem 0.85rem;
+      background: var(--bg-primary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      transition: border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .tech-pill:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      box-shadow: 0 5px 18px -6px rgba(34, 211, 238, 0.35);
+    }
+
+    .tech-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-top: 0.75rem;
+    }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { padding: 0.8rem 1rem; text-align: left; border-bottom: 1px solid var(--border-subtle); vertical-align: middle; }
+    th { font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-secondary); background: rgba(9, 9, 11, 0.6); }
+    tr:last-child td { border-bottom: none; }
+
+    .callout-card {
+      position: relative;
+      background: var(--bg-modal);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.3rem 1.45rem;
+      margin-top: 1.5rem;
+      box-shadow: inset 0 -4px 0 0 var(--accent);
+    }
+
+    .callout-card.danger {
+      margin-top: 0;
+      box-shadow: inset 0 -4px 0 0 var(--status-error);
+    }
+
+    .bdev-card--dark.accent-bottom {
+      box-shadow: inset 0 -4px 0 0 var(--accent);
+    }
+
+    .font-sample-sans { font-family: var(--font-sans); font-weight: 700; font-size: 1.12rem; color: var(--text-primary); margin-top: 0.5rem; }
+    .font-sample-mono { font-family: var(--font-mono); font-size: 0.9rem; color: var(--accent); margin-top: 0.35rem; }
+
+    .assets-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .asset-thumb { height: 105px; border-radius: 12px; background: var(--bg-primary); border: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: center; overflow: hidden; margin-bottom: 0.75rem; }
+    .asset-thumb img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
+    .footer-band {
+      background-color: var(--color-surface);
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 0 3.25rem;
+      position: relative;
+    }
+
+    .footer-divider { height: 1px; background: var(--gradient-footer); margin: 0 auto 1.25rem; max-width: 1100px; }
+    .footer-note { text-align: center; font-size: 0.85rem; color: var(--text-muted); }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+
+    @media print {
+      body { background: #ffffff !important; background-image: none !important; color: #111827 !important; padding: 0; }
+      .print-btn, .hero-orb { display: none; }
+      .hero-header, .full-band, .footer-band, .bdev-card, .callout-card, .table-wrap { background: #ffffff !important; color: #111827 !important; border: 1px solid #d1d5db !important; box-shadow: none !important; break-inside: avoid; }
+      th { background: #f3f4f6 !important; color: #111827 !important; }
+      .subtitle, .swatch-value, .info-card li, .rule-list li, .link-pill, td, .footer-note { color: #374151 !important; }
+      .eyebrow, .section-kicker, .swatch-token, h3, .card-link, .font-sample-mono, code { color: #0e7490 !important; background: #ecfeff !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero-header">
+    <div class="hero-orb hero-orb-cyan" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb-purple" aria-hidden="true"></div>
+    <div class="manual-container">
+      <div class="header-top">
+        <div class="brand-lockup">
+          <img src="https://braco.dev/logo-square.webp" alt="BRACODEV Isotype" />
+          <span class="eyebrow">🌐 Corporate Identity · BRACODEV</span>
+        </div>
+        <span class="link-pill">BDEV / bracodev</span>
+      </div>
+      <h1>Brand Manual <span class="hero-highlight">BRACODEV</span></h1>
+      <p class="subtitle">
+        Unified visual system for <code>https://braco.dev</code> (<code>/es</code>, <code>/en</code>, <code>/open-source</code>,
+        <code>/portfolio</code>, and <code>/blog</code>), aligned with hover effects, glassmorphism, and cyan + purple accents.
+      </p>
+      <div class="toolbar">
+        <button type="button" class="print-btn" onclick="window.print()">🖨️ Save / Export PDF</button>
+        <a class="link-pill" href="https://braco.dev/en">https://braco.dev/en</a>
+        <a class="link-pill" href="https://github.com/bracodev-ia">github.com/bracodev-ia</a>
+        <a class="link-pill" href="https://github.com/bracodev">github.com/bracodev</a>
+        <span class="link-pill">hi@braco.dev</span>
+        <span class="link-pill">dev@braco.dev</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="palette-section">
+    <div class="manual-container">
+      <div class="section-header">
+        <span class="section-kicker">COLOR SYSTEM</span>
+        <h2>🎨 Official Color Palette</h2>
+      </div>
+
+      <h3>⚡ Primary Colors &amp; Accents</h3>
+      <div class="swatches-grid">
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: #22d3ee;"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Cyan Pulse</div>
+            <div class="swatch-token">--accent / --color-primary</div>
+            <div class="swatch-value"><span class="color-chip color-chip--light" style="background:#22d3ee;">#22d3ee</span> · hover <span class="color-chip color-chip--light" style="background:#06b6d4;">#06b6d4</span></div>
+          </div>
+        </article>
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: rgba(34, 211, 238, 0.1);"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Cyan Dim</div>
+            <div class="swatch-token">--accent-dim</div>
+            <div class="swatch-value"><span class="color-chip color-chip--dark" style="background:rgba(34, 211, 238, 0.1);">rgba(34, 211, 238, 0.1)</span></div>
+          </div>
+        </article>
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: #a855f7;"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Purple Accent</div>
+            <div class="swatch-token">--accent-purple</div>
+            <div class="swatch-value"><span class="color-chip color-chip--dark" style="background:#a855f7;">#a855f7</span></div>
+          </div>
+        </article>
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: linear-gradient(135deg, #22d3ee 0%, #a855f7 100%);"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Gradient 1</div>
+            <div class="swatch-token">--gradient-1</div>
+            <div class="swatch-value"><span class="color-chip color-chip--light" style="background:linear-gradient(135deg, #22d3ee 0%, #a855f7 100%);">135deg · #22d3ee → #a855f7</span></div>
+          </div>
+        </article>
+      </div>
+
+      <h3>✍️ Text &amp; Status Colors</h3>
+      <div class="swatches-grid">
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: #fafafa;"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Crisp White</div>
+            <div class="swatch-token">--text-primary / --color-text</div>
+            <div class="swatch-value"><span class="color-chip color-chip--light" style="background:#fafafa;">#fafafa</span> · modals <span class="color-chip color-chip--light" style="background:#f4f4f5;">#f4f4f5</span></div>
+          </div>
+        </article>
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: #a1a1aa;"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Muted Silver</div>
+            <div class="swatch-token">--text-secondary</div>
+            <div class="swatch-value"><span class="color-chip color-chip--light" style="background:#a1a1aa;">#a1a1aa</span></div>
+          </div>
+        </article>
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: #71717a;"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Slate Muted</div>
+            <div class="swatch-token">--text-muted</div>
+            <div class="swatch-value"><span class="color-chip color-chip--dark" style="background:#71717a;">#71717a</span> · placeholder <span class="color-chip color-chip--dark" style="background:#52525b;">#52525b</span></div>
+          </div>
+        </article>
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: linear-gradient(90deg, #34d399 50%, #f87171 50%);"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Semantic Feedback</div>
+            <div class="swatch-token">success / error</div>
+            <div class="swatch-value"><span class="color-chip color-chip--light" style="background:#34d399;">#34d399</span> · <span class="color-chip color-chip--light" style="background:#f87171;">#f87171</span></div>
+          </div>
+        </article>
+      </div>
+
+      <h3>🌑 Dark Backgrounds &amp; Surfaces</h3>
+      <div class="swatches-grid">
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: #09090b;"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Void Dark</div>
+            <div class="swatch-token">--bg-primary / --color-bg</div>
+            <div class="swatch-value"><span class="color-chip color-chip--dark" style="background:#09090b;">#09090b</span></div>
+          </div>
+        </article>
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: #18181b;"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Surface Zinc</div>
+            <div class="swatch-token">--bg-card / --color-surface</div>
+            <div class="swatch-value"><span class="color-chip color-chip--dark" style="background:#18181b;">#18181b</span></div>
+          </div>
+        </article>
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: #121215;"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Modal Surface</div>
+            <div class="swatch-token">--bg-modal</div>
+            <div class="swatch-value"><span class="color-chip color-chip--dark" style="background:#121215;">#121215</span></div>
+          </div>
+        </article>
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: rgba(24, 24, 27, 0.7);"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Glass Surface</div>
+            <div class="swatch-token">--bg-glass</div>
+            <div class="swatch-value"><span class="color-chip color-chip--dark" style="background:rgba(24, 24, 27, 0.7);">rgba(24, 24, 27, 0.7)</span></div>
+          </div>
+        </article>
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: #27272a;"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Border Zinc</div>
+            <div class="swatch-token">--border / --color-border</div>
+            <div class="swatch-value"><span class="color-chip color-chip--dark" style="background:#27272a;">#27272a</span></div>
+          </div>
+        </article>
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: #1f1f23;"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Border Subtle</div>
+            <div class="swatch-token">--border-subtle</div>
+            <div class="swatch-value"><span class="color-chip color-chip--dark" style="background:#1f1f23;">#1f1f23</span></div>
+          </div>
+        </article>
+      </div>
+
+      <h3>☀️ Light Backgrounds &amp; Surfaces (<code>@media print</code> Exception)</h3>
+      <div class="swatches-grid">
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: #ffffff;"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Paper White</div>
+            <div class="swatch-token">print-bg</div>
+            <div class="swatch-value"><span class="color-chip color-chip--light" style="background:#ffffff;">#ffffff</span></div>
+          </div>
+        </article>
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: #d1d5db;"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Print Border</div>
+            <div class="swatch-token">print-border</div>
+            <div class="swatch-value"><span class="color-chip color-chip--light" style="background:#d1d5db;">#d1d5db</span></div>
+          </div>
+        </article>
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: #111827;"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Print Ink</div>
+            <div class="swatch-token">print-text</div>
+            <div class="swatch-value"><span class="color-chip color-chip--dark" style="background:#111827;">#111827</span> · <span class="color-chip color-chip--dark" style="background:#374151;">#374151</span></div>
+          </div>
+        </article>
+        <article class="bdev-card swatch-card">
+          <div class="swatch-preview" style="background: #0e7490;"></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Print Cyan</div>
+            <div class="swatch-token">print-accent</div>
+            <div class="swatch-value"><span class="color-chip color-chip--dark" style="background:#0e7490;">#0e7490</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="full-band full-band--bg">
+    <div class="manual-container">
+      <div class="section-header">
+        <span class="section-kicker">TOKENS &amp; ARCHITECTURE</span>
+        <h2>📋 CSS Variables &amp; Roles Table</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Role</th>
+              <th>CSS Variable</th>
+              <th>Hex / Value</th>
+              <th>Primary Use</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>🌑 Primary Background</td><td><code>--bg-primary</code> / <code>--color-bg</code></td><td><code>#09090b</code></td><td>Base background of the site, navbar, and main views</td></tr>
+            <tr><td>🃏 Surface / Cards</td><td><code>--bg-card</code> / <code>--color-surface</code></td><td><code>#18181b</code></td><td>Project cards, skills, sections, and modals</td></tr>
+            <tr><td>🪟 Modal / Elevated Surface</td><td><code>--bg-modal</code></td><td><code>#121215</code></td><td>Inner surface of contact modals</td></tr>
+            <tr><td>🧊 Translucent Glass</td><td><code>--bg-glass</code></td><td><code>rgba(24, 24, 27, 0.7)</code></td><td>Surfaces with backdrop blur</td></tr>
+            <tr><td>📐 Primary Border</td><td><code>--border</code> / <code>--color-border</code></td><td><code>#27272a</code></td><td>Card outlines, outline buttons, and dividers</td></tr>
+            <tr><td>🪞 Subtle Border</td><td><code>--border-subtle</code></td><td><code>#1f1f23</code></td><td>Discreet frames on glass-effect cards</td></tr>
+            <tr><td>✍️ Primary Text</td><td><code>--text-primary</code> / <code>--color-text</code></td><td><code>#fafafa</code></td><td>Titles, headings, and high-legibility content</td></tr>
+            <tr><td>📝 Secondary Text</td><td><code>--text-secondary</code></td><td><code>#a1a1aa</code></td><td>Descriptions, paragraphs, and navigation links</td></tr>
+            <tr><td>🌫️ Muted Text</td><td><code>--text-muted</code></td><td><code>#71717a</code></td><td>Secondary metadata, footer, and numbering</td></tr>
+            <tr><td>⚡ Primary Color / Accent</td><td><code>--accent</code> / <code>--color-primary</code></td><td><code>#22d3ee</code></td><td>Primary buttons, active accents, hover, and focus</td></tr>
+            <tr><td>💧 Dim Accent</td><td><code>--accent-dim</code></td><td><code>rgba(34, 211, 238, 0.1)</code></td><td>Subtle backgrounds for badges and buttons</td></tr>
+            <tr><td>🟣 Secondary Accent</td><td><code>--accent-purple</code></td><td><code>#a855f7</code></td><td>Gradients, secondary orbs, and footer divider</td></tr>
+            <tr><td>🌈 Primary Gradient</td><td><code>--gradient-1</code></td><td><code>linear-gradient(135deg, #22d3ee 0%, #a855f7 100%)</code></td><td>Animated top border on cards and accents</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout-card">
+        <h3>🧩 Token Rule</h3>
+        <ul class="rule-list">
+          <li><strong>Base declaration:</strong> include <code>--accent-purple: <span class="color-chip color-chip--dark" style="background:#a855f7;">#a855f7</span>;</code> in <code>:root</code>.</li>
+          <li><strong>Priority:</strong> use canonical tokens (<code>--bg-*</code>, <code>--border*</code>, <code>--text-*</code>, <code>--accent*</code>) in new components.</li>
+          <li><strong>Compatibility:</strong> keep <code>--color-*</code> only for legacy stylesheets.</li>
+          <li><strong>Card unification:</strong> apply a single base class with a top gradient line on hover, <span class="color-chip color-chip--light" style="background:#22d3ee;">#22d3ee</span> border, and deep shadow.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="full-band full-band--surface">
+    <div class="manual-container">
+      <div class="section-header">
+        <span class="section-kicker">IDENTITY &amp; MOTION</span>
+        <h2>✨ Visual System, Typography &amp; Assets</h2>
+      </div>
+      <div class="info-grid">
+        <article class="bdev-card bdev-card--dark info-card">
+          <span class="card-num">01</span>
+          <h3>🔤 Typography</h3>
+          <ul>
+            <li><strong>Primary Sans:</strong> <code>Inter</code> for UI, titles, and body copy.</li>
+            <li><strong>Monospace:</strong> <code>JetBrains Mono</code> for code, routes, and tokens.</li>
+          </ul>
+          <p class="font-sample-sans">BRACODEV — Web Engineering &amp; AI</p>
+          <p class="font-sample-mono">const brand = "https://braco.dev";</p>
+          <div class="tech-pills">
+            <span class="tech-pill"><span class="tech-dot"></span>Inter</span>
+            <span class="tech-pill"><span class="tech-dot"></span>JetBrains Mono</span>
+          </div>
+        </article>
+
+        <article class="bdev-card bdev-card--dark info-card">
+          <span class="card-num">02</span>
+          <h3>🎬 Video Effects &amp; Shadows</h3>
+          <ul>
+            <li>Card hover with elevation, <code>--gradient-1</code> top line, and <span class="color-chip color-chip--light" style="background:#22d3ee;">#22d3ee</span> glow.</li>
+            <li>Badges with a cyan dot and soft glow on interaction.</li>
+            <li>Links that expand their <code>gap</code> on hover.</li>
+          </ul>
+          <a class="card-link" href="https://braco.dev/portfolio">View Project ↗</a>
+        </article>
+      </div>
+
+      <h3>🖼️ Official Assets (Absolute URLs)</h3>
+      <div class="assets-grid">
+        <article class="bdev-card bdev-card--dark">
+          <div class="asset-thumb"><img src="https://braco.dev/logo.webp" alt="BRACODEV Horizontal Logo" /></div>
+          <div class="swatch-name">Horizontal Logo</div>
+          <div class="swatch-value"><code>https://braco.dev/logo.webp</code></div>
+        </article>
+        <article class="bdev-card bdev-card--dark">
+          <div class="asset-thumb"><img src="https://braco.dev/logo-square.webp" alt="BRACODEV Isotype" /></div>
+          <div class="swatch-name">Isotype (512×512)</div>
+          <div class="swatch-value"><code>https://braco.dev/logo-square.webp</code></div>
+        </article>
+        <article class="bdev-card bdev-card--dark">
+          <div class="asset-thumb"><img src="https://braco.dev/hero.webp" alt="BRACODEV Hero" /></div>
+          <div class="swatch-name">Hero</div>
+          <div class="swatch-value"><code>https://braco.dev/hero.webp</code></div>
+        </article>
+        <article class="bdev-card bdev-card--dark">
+          <div class="asset-thumb"><img src="https://braco.dev/og-image.webp" alt="BRACODEV Open Graph" /></div>
+          <div class="swatch-name">Open Graph</div>
+          <div class="swatch-value"><code>https://braco.dev/og-image.webp</code></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="full-band full-band--bg">
+    <div class="manual-container">
+      <div class="section-header">
+        <span class="section-kicker">BRAND GOVERNANCE</span>
+        <h2>📣 Brand Usage &amp; What NOT to Use</h2>
+      </div>
+      <div class="info-grid">
+        <article class="bdev-card bdev-card--dark accent-bottom info-card">
+          <span class="card-num">03</span>
+          <h3>💻 Web, Print &amp; Banners</h3>
+          <ul>
+            <li><strong>Web:</strong> dark theme, glassmorphism, <span class="color-chip color-chip--light" style="background:#22d3ee;">#22d3ee</span> focus, and unified cards.</li>
+            <li><strong>Print:</strong> light <code>@media print</code> strictly to save ink.</li>
+            <li><strong>Banners:</strong> dark background with <span class="color-chip color-chip--light" style="background:#22d3ee;">#22d3ee</span> and <span class="color-chip color-chip--dark" style="background:#a855f7;">#a855f7</span> lighting.</li>
+          </ul>
+        </article>
+        <article class="bdev-card bdev-card--dark info-card callout-card danger">
+          <span class="card-num">04</span>
+          <h3>🚫 What NOT to Use</h3>
+          <ul class="rule-list">
+            <li>Mixing two incompatible card styles in the same views.</li>
+            <li>Breaking dark mode or contrast on web, social media, or banners.</li>
+            <li>Using <span class="color-chip color-chip--light" style="background:#22d3ee;">#22d3ee</span> in long paragraphs or changing fonts/domains.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-band">
+    <div class="footer-divider"></div>
+    <p class="footer-note">BRACODEV (BDEV / bracodev) · https://braco.dev · Inter &amp; JetBrains Mono included via Google Fonts.</p>
+  </footer>
+</body>
+</html>
