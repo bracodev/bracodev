@@ -1,0 +1,49 @@
+name: Docs & Links Check
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "*.md"
+      - "assets/**"
+      - "lychee.toml"
+      - ".markdownlint-cli2.jsonc"
+      - ".github/workflows/docs-check.yml"
+  pull_request:
+    paths:
+      - "*.md"
+      - "assets/**"
+      - "lychee.toml"
+      - ".markdownlint-cli2.jsonc"
+      - ".github/workflows/docs-check.yml"
+  schedule:
+    - cron: "0 12 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  markdownlint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run markdownlint-cli2
+        run: npx --yes markdownlint-cli2
+
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Check links with lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config lychee.toml README.md README.es.md AGENTS.md
+          fail: true
