@@ -49,8 +49,6 @@
 | **DevOps e Infraestructura en la Nube** | Arquitectura en AWS, orquestación con Docker, pipelines de CI/CD, hardening de Linux, auditoría de sistemas |
 | **Herramientas de IA y Agentes Locales** | Skills de OpenCode, auditores estáticos de código, modelos compactos en Ollama, flujos automatizados de ingeniería |
 
-
-
 ### `02` · Ecosistema de IA y Código Abierto (`@bracodev-ia`)
 
 Skills de código abierto, reglas de DevOps y configuraciones compactas de LLM bajo **[BRACODEV IA](https://github.com/bracodev-ia)** ([Hub Open Source →](https://braco.dev/es/open-source)):
@@ -65,7 +63,6 @@ Skills de código abierto, reglas de DevOps y configuraciones compactas de LLM b
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,ts,vue,nuxt,astro,tailwind,mysql,postgres,mongodb,redis,firebase,aws,docker,linux,git,githubactions&perline=9&theme=dark" alt="Stack Tecnológico Principal" />
 </p>
-
 
 ### `04` · Proyectos Destacados en Producción
 
