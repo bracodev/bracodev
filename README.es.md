@@ -71,10 +71,10 @@ Skills de código abierto, reglas de DevOps y configuraciones compactas de LLM b
 
 - **[MTH Happiness](https://mthhappiness.com/)** — Plataforma multiempresa de inteligencia de compensación para empresas de México que permite visualizar, analizar y optimizar estructuras salariales con datos en tiempo real y proyecciones estratégicas impulsadas por IA <br/>`Datos en Tiempo Real` · `IA` · `Multiempresa`
 - **[Tim Hortons Panamá](https://timhortons.com.pa/)** — Arquitectura cloud de comercio electrónico de alta disponibilidad <br/>`Angular` · `Spring Boot` · `AWS`
-- **[Kuentro](https://kuentro.com)** — Plataforma fintech, microservicios e integraciones de pago <br/>`Laravel` · `CodeIgniter` · `VueJS` · `Node.js` · `AWS`
+- **[Kuentro](https://kuentro.com)** — Plataforma fintech, microservicios e integraciones de pago <br/>`Laravel` · `CodeIgniter` · `Vue` · `Node.js` · `AWS`
 - **[FlexPark](https://flexpark.es)** — Plataforma de gestión y analítica de estacionamientos en tiempo real<br/>`Vue.js` · `Node.js`
-- **[AZA](https://aza.lawyer/)** — Portal legal integrado con HubSpot CRM y automatización <br/> `WordPress` · `VueJS` · `Quasar`· `HubSpot`
-- **Product Owner · MegaCreativo** — Lideré la entrega digital de extremo a extremo (branding, sitios web y aplicaciones a medida para la gestión de procesos), automatizando flujos de trabajo para ahorrar tiempo y generar beneficios económicos mientras coordinaba equipos de Desarrollo, Marketing y Diseño.<br/>`Laravel` · `VueJS` · `WHM` · `WHMCS`
+- **[AZA](https://aza.lawyer/)** — Portal legal integrado con HubSpot CRM y automatización <br/> `WordPress` · `Vue` · `Quasar`· `HubSpot`
+- **Product Owner · MegaCreativo** — Lideré la entrega digital de extremo a extremo (branding, sitios web y aplicaciones a medida para la gestión de procesos), automatizando flujos de trabajo para ahorrar tiempo y generar beneficios económicos mientras coordinaba equipos de Desarrollo, Marketing y Diseño.<br/>`Laravel` · `Vue` · `WHM` · `WHMCS`
 
 [Explorar portafolio completo →](https://braco.dev/es/portfolio)
 

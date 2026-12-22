@@ -68,10 +68,10 @@ Open-source skills, DevOps rules, and compact LLM setups under **[BRACODEV IA](h
 
 - **[MTH Happiness](https://mthhappiness.com/)** — Multi-company compensation intelligence platform for enterprises across Mexico to visualize, analyze, and optimize salary structures with real-time data and AI-powered strategic projections <br/>`Real-Time Data` · `AI` · `Multi-Company`
 - **[Tim Hortons Panamá](https://timhortons.com.pa/)** — High-availability e-commerce cloud architecture <br/>`Angular` · `Spring Boot` · `AWS`
-- **[Kuentro](https://kuentro.com)** — Fintech platform, microservices & payment integrations <br/>`Laravel` · `CodeIgniter` · `VueJS` · `Node.js` · `AWS`
+- **[Kuentro](https://kuentro.com)** — Fintech platform, microservices & payment integrations <br/>`Laravel` · `CodeIgniter` · `Vue` · `Node.js` · `AWS`
 - **[FlexPark](https://flexpark.es)** — Real-time parking management & analytics platform<br/>`Vue.js` · `Node.js`
-- **[AZA](https://aza.lawyer/)** — Legal portal integrated with HubSpot CRM & automation <br/> `WordPress` · `VueJs` · `Quasar` · `HubSpot`
-- **Product Owner · MegaCreativo** — Led end-to-end digital delivery (branding, websites, and custom process-management apps), automating workflows for time savings and financial benefits while coordinating Development, Marketing, and Design teams.<br/>`Laravel` · `VueJS` · `WHM` · `WHMCS`
+- **[AZA](https://aza.lawyer/)** — Legal portal integrated with HubSpot CRM & automation <br/> `WordPress` · `Vue` · `Quasar` · `HubSpot`
+- **Product Owner · MegaCreativo** — Led end-to-end digital delivery (branding, websites, and custom process-management apps), automating workflows for time savings and financial benefits while coordinating Development, Marketing, and Design teams.<br/>`Laravel` · `Vue` · `WHM` · `WHMCS`
 
 [Explore full portfolio →](https://braco.dev/en/portfolio)
 
