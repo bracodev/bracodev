@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <strong style="font-size:2rem">BRAYAN RINCÓN</strong> <br/>
-  <strong  style="font-size:1.3rem">BRACODE / BDEV</strong> <br/>
+  <strong>BRAYAN RINCÓN</strong> <br/>
+  <strong>BRACODEV (BDEV)</strong> <br/>
   Building scalable cloud architectures, developer tooling, and local AI agent workflows.
 </p>
 
@@ -49,10 +49,6 @@
 | **DevOps & Cloud Infrastructure** | AWS architecture, Docker orchestration, CI/CD pipelines, Linux hardening, systems auditing |
 | **AI Tooling & Local Agents** | OpenCode skills, static code auditors, Ollama compact models, automated engineering workflows |
 
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</p>
-
 ### `02` · AI & Open-Source Ecosystem (`@bracodev-ia`)
 
 Open-source skills, DevOps rules, and compact LLM setups under **[BRACODEV IA](https://github.com/bracodev-ia)** ([Open Source Hub →](https://braco.dev/en/open-source)):
@@ -62,28 +58,20 @@ Open-source skills, DevOps rules, and compact LLM setups under **[BRACODEV IA](h
 - **[bdev-migration-rollback-verifier](https://github.com/bracodev-ia/bdev-migration-rollback-verifier)** — Verifies database migrations for reversible rollbacks and flags destructive DDL.
 - **[llm-agents-compacts](https://github.com/bracodev-ia/llm-agents-compacts)** — Compact Ollama Modelfiles and OpenCode provider presets for low-latency local coding.
 
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</p>
-
 ### `03` · Core Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,ts,vue,nuxt,astro,tailwind,mysql,postgres,mongodb,redis,firebase,aws,docker,linux,git,githubactions&perline=9&theme=dark" alt="Core Tech Stack" />
 </p>
 
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</p>
-
 ### `04` · Selected Production Work
 
 - **[MTH Happiness](https://mthhappiness.com/)** — Multi-company compensation intelligence platform for enterprises across Mexico to visualize, analyze, and optimize salary structures with real-time data and AI-powered strategic projections <br/>`Real-Time Data` · `AI` · `Multi-Company`
 - **[Tim Hortons Panamá](https://timhortons.com.pa/)** — High-availability e-commerce cloud architecture <br/>`Angular` · `Spring Boot` · `AWS`
-- **[Kuentro](https://kuentro.com)** — Fintech platform, microservices & payment integrations <br/>`Laravel` · `CodeIgniter` ·  `VueJS` · `Node.js` · `AWS`
+- **[Kuentro](https://kuentro.com)** — Fintech platform, microservices & payment integrations <br/>`Laravel` · `CodeIgniter` · `VueJS` · `Node.js` · `AWS`
 - **[FlexPark](https://flexpark.es)** — Real-time parking management & analytics platform<br/>`Vue.js` · `Node.js`
-- **[AZA](https://aza.lawyer/)** — Legal portal integrated with HubSpot CRM & automation <br/> `WordPress` · `HubSpot` · `HubSpot`
-- **[Product Owner · MegaCreativo]** — Led end-to-end digital delivery (branding, websites, and custom process-management apps), automating workflows for time savings and financial benefits while coordinating Development, Marketing, and Design teams.<br/>`Laravel` · `VueJS` · `WHM` · `WHMCS`
+- **[AZA](https://aza.lawyer/)** — Legal portal integrated with HubSpot CRM & automation <br/> `WordPress` · `VueJs` · `Quazar` · `HubSpot`
+- **Product Owner · MegaCreativo** — Led end-to-end digital delivery (branding, websites, and custom process-management apps), automating workflows for time savings and financial benefits while coordinating Development, Marketing, and Design teams.<br/>`Laravel` · `VueJS` · `WHM` · `WHMCS`
 
 [Explore full portfolio →](https://braco.dev/en/portfolio)
 
